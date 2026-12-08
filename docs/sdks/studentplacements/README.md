@@ -295,6 +295,16 @@ Models.Requests.StudentPlacementSearchResponse? res = await sdk.StudentPlacement
                 EndDate = DateOnly.Parse("2024-01-15"),
                 ArchiveYear = "example",
                 ArchivedAt = System.DateTime.Parse("2024-01-15T10:30:00Z").ToUniversalTime(),
+                AttendanceMinutesHT = 42,
+                AttendanceMinutesVT = 42,
+                AbsenceUnreportedMinutesHT = 42,
+                AbsenceUnreportedMinutesVT = 42,
+                AbsenceReportedMinutesHT = 42,
+                AbsenceReportedMinutesVT = 42,
+                AbsencePartialUnreportedMinutesHT = 42,
+                AbsencePartialUnreportedMinutesVT = 42,
+                AbsencePartialReportedMinutesHT = 42,
+                AbsencePartialReportedMinutesVT = 42,
             },
             NotEquals = new StudentPlacementSearchNotEquals() {
                 Id = "123e4567-e89b-12d3-a456-426614174000",
@@ -322,6 +332,16 @@ Models.Requests.StudentPlacementSearchResponse? res = await sdk.StudentPlacement
                 EndDate = DateOnly.Parse("2024-01-15"),
                 ArchiveYear = "example",
                 ArchivedAt = System.DateTime.Parse("2024-01-15T10:30:00Z").ToUniversalTime(),
+                AttendanceMinutesHT = 42,
+                AttendanceMinutesVT = 42,
+                AbsenceUnreportedMinutesHT = 42,
+                AbsenceUnreportedMinutesVT = 42,
+                AbsenceReportedMinutesHT = 42,
+                AbsenceReportedMinutesVT = 42,
+                AbsencePartialUnreportedMinutesHT = 42,
+                AbsencePartialUnreportedMinutesVT = 42,
+                AbsencePartialReportedMinutesHT = 42,
+                AbsencePartialReportedMinutesVT = 42,
             },
             GreaterThan = new StudentPlacementSearchGreaterThan() {
                 Meta = new StudentPlacementSearchGreaterThanMeta() {
@@ -332,6 +352,16 @@ Models.Requests.StudentPlacementSearchResponse? res = await sdk.StudentPlacement
                 StartDate = DateOnly.Parse("2024-01-15"),
                 EndDate = DateOnly.Parse("2024-01-15"),
                 ArchivedAt = System.DateTime.Parse("2024-01-15T10:30:00Z").ToUniversalTime(),
+                AttendanceMinutesHT = 42,
+                AttendanceMinutesVT = 42,
+                AbsenceUnreportedMinutesHT = 42,
+                AbsenceUnreportedMinutesVT = 42,
+                AbsenceReportedMinutesHT = 42,
+                AbsenceReportedMinutesVT = 42,
+                AbsencePartialUnreportedMinutesHT = 42,
+                AbsencePartialUnreportedMinutesVT = 42,
+                AbsencePartialReportedMinutesHT = 42,
+                AbsencePartialReportedMinutesVT = 42,
             },
             SmallerThan = new StudentPlacementSearchSmallerThan() {
                 Meta = new StudentPlacementSearchSmallerThanMeta() {
@@ -342,6 +372,16 @@ Models.Requests.StudentPlacementSearchResponse? res = await sdk.StudentPlacement
                 StartDate = DateOnly.Parse("2024-01-15"),
                 EndDate = DateOnly.Parse("2024-01-15"),
                 ArchivedAt = System.DateTime.Parse("2024-01-15T10:30:00Z").ToUniversalTime(),
+                AttendanceMinutesHT = 42,
+                AttendanceMinutesVT = 42,
+                AbsenceUnreportedMinutesHT = 42,
+                AbsenceUnreportedMinutesVT = 42,
+                AbsenceReportedMinutesHT = 42,
+                AbsenceReportedMinutesVT = 42,
+                AbsencePartialUnreportedMinutesHT = 42,
+                AbsencePartialUnreportedMinutesVT = 42,
+                AbsencePartialReportedMinutesHT = 42,
+                AbsencePartialReportedMinutesVT = 42,
             },
             GreaterOrEqual = new StudentPlacementSearchGreaterOrEqual() {
                 Meta = new StudentPlacementSearchGreaterOrEqualMeta() {
@@ -352,6 +392,16 @@ Models.Requests.StudentPlacementSearchResponse? res = await sdk.StudentPlacement
                 StartDate = DateOnly.Parse("2024-01-15"),
                 EndDate = DateOnly.Parse("2024-01-15"),
                 ArchivedAt = System.DateTime.Parse("2024-01-15T10:30:00Z").ToUniversalTime(),
+                AttendanceMinutesHT = 42,
+                AttendanceMinutesVT = 42,
+                AbsenceUnreportedMinutesHT = 42,
+                AbsenceUnreportedMinutesVT = 42,
+                AbsenceReportedMinutesHT = 42,
+                AbsenceReportedMinutesVT = 42,
+                AbsencePartialUnreportedMinutesHT = 42,
+                AbsencePartialUnreportedMinutesVT = 42,
+                AbsencePartialReportedMinutesHT = 42,
+                AbsencePartialReportedMinutesVT = 42,
             },
             SmallerOrEqual = new StudentPlacementSearchSmallerOrEqual() {
                 Meta = new StudentPlacementSearchSmallerOrEqualMeta() {
@@ -362,6 +412,16 @@ Models.Requests.StudentPlacementSearchResponse? res = await sdk.StudentPlacement
                 StartDate = DateOnly.Parse("2024-01-15"),
                 EndDate = DateOnly.Parse("2024-01-15"),
                 ArchivedAt = System.DateTime.Parse("2024-01-15T10:30:00Z").ToUniversalTime(),
+                AttendanceMinutesHT = 42,
+                AttendanceMinutesVT = 42,
+                AbsenceUnreportedMinutesHT = 42,
+                AbsenceUnreportedMinutesVT = 42,
+                AbsenceReportedMinutesHT = 42,
+                AbsenceReportedMinutesVT = 42,
+                AbsencePartialUnreportedMinutesHT = 42,
+                AbsencePartialUnreportedMinutesVT = 42,
+                AbsencePartialReportedMinutesHT = 42,
+                AbsencePartialReportedMinutesVT = 42,
             },
             Contains = new StudentPlacementSearchContains() {
                 Id = new List<string>() {
@@ -421,6 +481,36 @@ Models.Requests.StudentPlacementSearchResponse? res = await sdk.StudentPlacement
                 },
                 ArchiveYear = new List<string>() {
                     "example",
+                },
+                AttendanceMinutesHT = new List<long>() {
+                    42,
+                },
+                AttendanceMinutesVT = new List<long>() {
+                    42,
+                },
+                AbsenceUnreportedMinutesHT = new List<long>() {
+                    42,
+                },
+                AbsenceUnreportedMinutesVT = new List<long>() {
+                    42,
+                },
+                AbsenceReportedMinutesHT = new List<long>() {
+                    42,
+                },
+                AbsenceReportedMinutesVT = new List<long>() {
+                    42,
+                },
+                AbsencePartialUnreportedMinutesHT = new List<long>() {
+                    42,
+                },
+                AbsencePartialUnreportedMinutesVT = new List<long>() {
+                    42,
+                },
+                AbsencePartialReportedMinutesHT = new List<long>() {
+                    42,
+                },
+                AbsencePartialReportedMinutesVT = new List<long>() {
+                    42,
                 },
             },
             NotContains = new StudentPlacementSearchNotContains() {
@@ -482,6 +572,36 @@ Models.Requests.StudentPlacementSearchResponse? res = await sdk.StudentPlacement
                 ArchiveYear = new List<string>() {
                     "example",
                 },
+                AttendanceMinutesHT = new List<long>() {
+                    42,
+                },
+                AttendanceMinutesVT = new List<long>() {
+                    42,
+                },
+                AbsenceUnreportedMinutesHT = new List<long>() {
+                    42,
+                },
+                AbsenceUnreportedMinutesVT = new List<long>() {
+                    42,
+                },
+                AbsenceReportedMinutesHT = new List<long>() {
+                    42,
+                },
+                AbsenceReportedMinutesVT = new List<long>() {
+                    42,
+                },
+                AbsencePartialUnreportedMinutesHT = new List<long>() {
+                    42,
+                },
+                AbsencePartialUnreportedMinutesVT = new List<long>() {
+                    42,
+                },
+                AbsencePartialReportedMinutesHT = new List<long>() {
+                    42,
+                },
+                AbsencePartialReportedMinutesVT = new List<long>() {
+                    42,
+                },
             },
             Like = new StudentPlacementSearchLike() {
                 External = new StudentPlacementSearchLikeExternal() {
@@ -522,6 +642,16 @@ Models.Requests.StudentPlacementSearchResponse? res = await sdk.StudentPlacement
                 EndDate = true,
                 ArchiveYear = true,
                 ArchivedAt = true,
+                AttendanceMinutesHT = true,
+                AttendanceMinutesVT = true,
+                AbsenceUnreportedMinutesHT = true,
+                AbsenceUnreportedMinutesVT = true,
+                AbsenceReportedMinutesHT = true,
+                AbsenceReportedMinutesVT = true,
+                AbsencePartialUnreportedMinutesHT = true,
+                AbsencePartialUnreportedMinutesVT = true,
+                AbsencePartialReportedMinutesHT = true,
+                AbsencePartialReportedMinutesVT = true,
             },
             NotNull = new StudentPlacementSearchNotNull() {
                 Meta = new StudentPlacementSearchNotNullMeta() {
@@ -542,6 +672,16 @@ Models.Requests.StudentPlacementSearchResponse? res = await sdk.StudentPlacement
                 EndDate = true,
                 ArchiveYear = true,
                 ArchivedAt = true,
+                AttendanceMinutesHT = true,
+                AttendanceMinutesVT = true,
+                AbsenceUnreportedMinutesHT = true,
+                AbsenceUnreportedMinutesVT = true,
+                AbsenceReportedMinutesHT = true,
+                AbsenceReportedMinutesVT = true,
+                AbsencePartialUnreportedMinutesHT = true,
+                AbsencePartialUnreportedMinutesVT = true,
+                AbsencePartialReportedMinutesHT = true,
+                AbsencePartialReportedMinutesVT = true,
             },
             OrCondition = true,
         },
@@ -602,6 +742,16 @@ Models.Requests.StudentPlacementSearchResponse? res = await sdk.StudentPlacement
                 EndDate = DateOnly.Parse("2024-01-15"),
                 ArchiveYear = "example",
                 ArchivedAt = System.DateTime.Parse("2024-01-15T10:30:00Z").ToUniversalTime(),
+                AttendanceMinutesHT = 42,
+                AttendanceMinutesVT = 42,
+                AbsenceUnreportedMinutesHT = 42,
+                AbsenceUnreportedMinutesVT = 42,
+                AbsenceReportedMinutesHT = 42,
+                AbsenceReportedMinutesVT = 42,
+                AbsencePartialUnreportedMinutesHT = 42,
+                AbsencePartialUnreportedMinutesVT = 42,
+                AbsencePartialReportedMinutesHT = 42,
+                AbsencePartialReportedMinutesVT = 42,
             },
             NotEquals = new StudentPlacementSearchNotEquals() {
                 Id = "123e4567-e89b-12d3-a456-426614174000",
@@ -629,6 +779,16 @@ Models.Requests.StudentPlacementSearchResponse? res = await sdk.StudentPlacement
                 EndDate = DateOnly.Parse("2024-01-15"),
                 ArchiveYear = "example",
                 ArchivedAt = System.DateTime.Parse("2024-01-15T10:30:00Z").ToUniversalTime(),
+                AttendanceMinutesHT = 42,
+                AttendanceMinutesVT = 42,
+                AbsenceUnreportedMinutesHT = 42,
+                AbsenceUnreportedMinutesVT = 42,
+                AbsenceReportedMinutesHT = 42,
+                AbsenceReportedMinutesVT = 42,
+                AbsencePartialUnreportedMinutesHT = 42,
+                AbsencePartialUnreportedMinutesVT = 42,
+                AbsencePartialReportedMinutesHT = 42,
+                AbsencePartialReportedMinutesVT = 42,
             },
             GreaterThan = new StudentPlacementSearchGreaterThan() {
                 Meta = new StudentPlacementSearchGreaterThanMeta() {
@@ -639,6 +799,16 @@ Models.Requests.StudentPlacementSearchResponse? res = await sdk.StudentPlacement
                 StartDate = DateOnly.Parse("2024-01-15"),
                 EndDate = DateOnly.Parse("2024-01-15"),
                 ArchivedAt = System.DateTime.Parse("2024-01-15T10:30:00Z").ToUniversalTime(),
+                AttendanceMinutesHT = 42,
+                AttendanceMinutesVT = 42,
+                AbsenceUnreportedMinutesHT = 42,
+                AbsenceUnreportedMinutesVT = 42,
+                AbsenceReportedMinutesHT = 42,
+                AbsenceReportedMinutesVT = 42,
+                AbsencePartialUnreportedMinutesHT = 42,
+                AbsencePartialUnreportedMinutesVT = 42,
+                AbsencePartialReportedMinutesHT = 42,
+                AbsencePartialReportedMinutesVT = 42,
             },
             SmallerThan = new StudentPlacementSearchSmallerThan() {
                 Meta = new StudentPlacementSearchSmallerThanMeta() {
@@ -649,6 +819,16 @@ Models.Requests.StudentPlacementSearchResponse? res = await sdk.StudentPlacement
                 StartDate = DateOnly.Parse("2024-01-15"),
                 EndDate = DateOnly.Parse("2024-01-15"),
                 ArchivedAt = System.DateTime.Parse("2024-01-15T10:30:00Z").ToUniversalTime(),
+                AttendanceMinutesHT = 42,
+                AttendanceMinutesVT = 42,
+                AbsenceUnreportedMinutesHT = 42,
+                AbsenceUnreportedMinutesVT = 42,
+                AbsenceReportedMinutesHT = 42,
+                AbsenceReportedMinutesVT = 42,
+                AbsencePartialUnreportedMinutesHT = 42,
+                AbsencePartialUnreportedMinutesVT = 42,
+                AbsencePartialReportedMinutesHT = 42,
+                AbsencePartialReportedMinutesVT = 42,
             },
             GreaterOrEqual = new StudentPlacementSearchGreaterOrEqual() {
                 Meta = new StudentPlacementSearchGreaterOrEqualMeta() {
@@ -659,6 +839,16 @@ Models.Requests.StudentPlacementSearchResponse? res = await sdk.StudentPlacement
                 StartDate = DateOnly.Parse("2024-01-15"),
                 EndDate = DateOnly.Parse("2024-01-15"),
                 ArchivedAt = System.DateTime.Parse("2024-01-15T10:30:00Z").ToUniversalTime(),
+                AttendanceMinutesHT = 42,
+                AttendanceMinutesVT = 42,
+                AbsenceUnreportedMinutesHT = 42,
+                AbsenceUnreportedMinutesVT = 42,
+                AbsenceReportedMinutesHT = 42,
+                AbsenceReportedMinutesVT = 42,
+                AbsencePartialUnreportedMinutesHT = 42,
+                AbsencePartialUnreportedMinutesVT = 42,
+                AbsencePartialReportedMinutesHT = 42,
+                AbsencePartialReportedMinutesVT = 42,
             },
             SmallerOrEqual = new StudentPlacementSearchSmallerOrEqual() {
                 Meta = new StudentPlacementSearchSmallerOrEqualMeta() {
@@ -669,6 +859,16 @@ Models.Requests.StudentPlacementSearchResponse? res = await sdk.StudentPlacement
                 StartDate = DateOnly.Parse("2024-01-15"),
                 EndDate = DateOnly.Parse("2024-01-15"),
                 ArchivedAt = System.DateTime.Parse("2024-01-15T10:30:00Z").ToUniversalTime(),
+                AttendanceMinutesHT = 42,
+                AttendanceMinutesVT = 42,
+                AbsenceUnreportedMinutesHT = 42,
+                AbsenceUnreportedMinutesVT = 42,
+                AbsenceReportedMinutesHT = 42,
+                AbsenceReportedMinutesVT = 42,
+                AbsencePartialUnreportedMinutesHT = 42,
+                AbsencePartialUnreportedMinutesVT = 42,
+                AbsencePartialReportedMinutesHT = 42,
+                AbsencePartialReportedMinutesVT = 42,
             },
             Contains = new StudentPlacementSearchContains() {
                 Id = new List<string>() {
@@ -728,6 +928,36 @@ Models.Requests.StudentPlacementSearchResponse? res = await sdk.StudentPlacement
                 },
                 ArchiveYear = new List<string>() {
                     "example",
+                },
+                AttendanceMinutesHT = new List<long>() {
+                    42,
+                },
+                AttendanceMinutesVT = new List<long>() {
+                    42,
+                },
+                AbsenceUnreportedMinutesHT = new List<long>() {
+                    42,
+                },
+                AbsenceUnreportedMinutesVT = new List<long>() {
+                    42,
+                },
+                AbsenceReportedMinutesHT = new List<long>() {
+                    42,
+                },
+                AbsenceReportedMinutesVT = new List<long>() {
+                    42,
+                },
+                AbsencePartialUnreportedMinutesHT = new List<long>() {
+                    42,
+                },
+                AbsencePartialUnreportedMinutesVT = new List<long>() {
+                    42,
+                },
+                AbsencePartialReportedMinutesHT = new List<long>() {
+                    42,
+                },
+                AbsencePartialReportedMinutesVT = new List<long>() {
+                    42,
                 },
             },
             NotContains = new StudentPlacementSearchNotContains() {
@@ -789,6 +1019,36 @@ Models.Requests.StudentPlacementSearchResponse? res = await sdk.StudentPlacement
                 ArchiveYear = new List<string>() {
                     "example",
                 },
+                AttendanceMinutesHT = new List<long>() {
+                    42,
+                },
+                AttendanceMinutesVT = new List<long>() {
+                    42,
+                },
+                AbsenceUnreportedMinutesHT = new List<long>() {
+                    42,
+                },
+                AbsenceUnreportedMinutesVT = new List<long>() {
+                    42,
+                },
+                AbsenceReportedMinutesHT = new List<long>() {
+                    42,
+                },
+                AbsenceReportedMinutesVT = new List<long>() {
+                    42,
+                },
+                AbsencePartialUnreportedMinutesHT = new List<long>() {
+                    42,
+                },
+                AbsencePartialUnreportedMinutesVT = new List<long>() {
+                    42,
+                },
+                AbsencePartialReportedMinutesHT = new List<long>() {
+                    42,
+                },
+                AbsencePartialReportedMinutesVT = new List<long>() {
+                    42,
+                },
             },
             Like = new StudentPlacementSearchLike() {
                 External = new StudentPlacementSearchLikeExternal() {
@@ -829,6 +1089,16 @@ Models.Requests.StudentPlacementSearchResponse? res = await sdk.StudentPlacement
                 EndDate = true,
                 ArchiveYear = true,
                 ArchivedAt = true,
+                AttendanceMinutesHT = true,
+                AttendanceMinutesVT = true,
+                AbsenceUnreportedMinutesHT = true,
+                AbsenceUnreportedMinutesVT = true,
+                AbsenceReportedMinutesHT = true,
+                AbsenceReportedMinutesVT = true,
+                AbsencePartialUnreportedMinutesHT = true,
+                AbsencePartialUnreportedMinutesVT = true,
+                AbsencePartialReportedMinutesHT = true,
+                AbsencePartialReportedMinutesVT = true,
             },
             NotNull = new StudentPlacementSearchNotNull() {
                 Meta = new StudentPlacementSearchNotNullMeta() {
@@ -849,6 +1119,16 @@ Models.Requests.StudentPlacementSearchResponse? res = await sdk.StudentPlacement
                 EndDate = true,
                 ArchiveYear = true,
                 ArchivedAt = true,
+                AttendanceMinutesHT = true,
+                AttendanceMinutesVT = true,
+                AbsenceUnreportedMinutesHT = true,
+                AbsenceUnreportedMinutesVT = true,
+                AbsenceReportedMinutesHT = true,
+                AbsenceReportedMinutesVT = true,
+                AbsencePartialUnreportedMinutesHT = true,
+                AbsencePartialUnreportedMinutesVT = true,
+                AbsencePartialReportedMinutesHT = true,
+                AbsencePartialReportedMinutesVT = true,
             },
             OrCondition = true,
         },
@@ -909,6 +1189,16 @@ Models.Requests.StudentPlacementSearchResponse? res = await sdk.StudentPlacement
                 EndDate = DateOnly.Parse("2024-01-15"),
                 ArchiveYear = "example",
                 ArchivedAt = System.DateTime.Parse("2024-01-15T10:30:00Z").ToUniversalTime(),
+                AttendanceMinutesHT = 42,
+                AttendanceMinutesVT = 42,
+                AbsenceUnreportedMinutesHT = 42,
+                AbsenceUnreportedMinutesVT = 42,
+                AbsenceReportedMinutesHT = 42,
+                AbsenceReportedMinutesVT = 42,
+                AbsencePartialUnreportedMinutesHT = 42,
+                AbsencePartialUnreportedMinutesVT = 42,
+                AbsencePartialReportedMinutesHT = 42,
+                AbsencePartialReportedMinutesVT = 42,
             },
             NotEquals = new StudentPlacementSearchNotEquals() {
                 Id = "123e4567-e89b-12d3-a456-426614174000",
@@ -936,6 +1226,16 @@ Models.Requests.StudentPlacementSearchResponse? res = await sdk.StudentPlacement
                 EndDate = DateOnly.Parse("2024-01-15"),
                 ArchiveYear = "example",
                 ArchivedAt = System.DateTime.Parse("2024-01-15T10:30:00Z").ToUniversalTime(),
+                AttendanceMinutesHT = 42,
+                AttendanceMinutesVT = 42,
+                AbsenceUnreportedMinutesHT = 42,
+                AbsenceUnreportedMinutesVT = 42,
+                AbsenceReportedMinutesHT = 42,
+                AbsenceReportedMinutesVT = 42,
+                AbsencePartialUnreportedMinutesHT = 42,
+                AbsencePartialUnreportedMinutesVT = 42,
+                AbsencePartialReportedMinutesHT = 42,
+                AbsencePartialReportedMinutesVT = 42,
             },
             GreaterThan = new StudentPlacementSearchGreaterThan() {
                 Meta = new StudentPlacementSearchGreaterThanMeta() {
@@ -946,6 +1246,16 @@ Models.Requests.StudentPlacementSearchResponse? res = await sdk.StudentPlacement
                 StartDate = DateOnly.Parse("2024-01-15"),
                 EndDate = DateOnly.Parse("2024-01-15"),
                 ArchivedAt = System.DateTime.Parse("2024-01-15T10:30:00Z").ToUniversalTime(),
+                AttendanceMinutesHT = 42,
+                AttendanceMinutesVT = 42,
+                AbsenceUnreportedMinutesHT = 42,
+                AbsenceUnreportedMinutesVT = 42,
+                AbsenceReportedMinutesHT = 42,
+                AbsenceReportedMinutesVT = 42,
+                AbsencePartialUnreportedMinutesHT = 42,
+                AbsencePartialUnreportedMinutesVT = 42,
+                AbsencePartialReportedMinutesHT = 42,
+                AbsencePartialReportedMinutesVT = 42,
             },
             SmallerThan = new StudentPlacementSearchSmallerThan() {
                 Meta = new StudentPlacementSearchSmallerThanMeta() {
@@ -956,6 +1266,16 @@ Models.Requests.StudentPlacementSearchResponse? res = await sdk.StudentPlacement
                 StartDate = DateOnly.Parse("2024-01-15"),
                 EndDate = DateOnly.Parse("2024-01-15"),
                 ArchivedAt = System.DateTime.Parse("2024-01-15T10:30:00Z").ToUniversalTime(),
+                AttendanceMinutesHT = 42,
+                AttendanceMinutesVT = 42,
+                AbsenceUnreportedMinutesHT = 42,
+                AbsenceUnreportedMinutesVT = 42,
+                AbsenceReportedMinutesHT = 42,
+                AbsenceReportedMinutesVT = 42,
+                AbsencePartialUnreportedMinutesHT = 42,
+                AbsencePartialUnreportedMinutesVT = 42,
+                AbsencePartialReportedMinutesHT = 42,
+                AbsencePartialReportedMinutesVT = 42,
             },
             GreaterOrEqual = new StudentPlacementSearchGreaterOrEqual() {
                 Meta = new StudentPlacementSearchGreaterOrEqualMeta() {
@@ -966,6 +1286,16 @@ Models.Requests.StudentPlacementSearchResponse? res = await sdk.StudentPlacement
                 StartDate = DateOnly.Parse("2024-01-15"),
                 EndDate = DateOnly.Parse("2024-01-15"),
                 ArchivedAt = System.DateTime.Parse("2024-01-15T10:30:00Z").ToUniversalTime(),
+                AttendanceMinutesHT = 42,
+                AttendanceMinutesVT = 42,
+                AbsenceUnreportedMinutesHT = 42,
+                AbsenceUnreportedMinutesVT = 42,
+                AbsenceReportedMinutesHT = 42,
+                AbsenceReportedMinutesVT = 42,
+                AbsencePartialUnreportedMinutesHT = 42,
+                AbsencePartialUnreportedMinutesVT = 42,
+                AbsencePartialReportedMinutesHT = 42,
+                AbsencePartialReportedMinutesVT = 42,
             },
             SmallerOrEqual = new StudentPlacementSearchSmallerOrEqual() {
                 Meta = new StudentPlacementSearchSmallerOrEqualMeta() {
@@ -976,6 +1306,16 @@ Models.Requests.StudentPlacementSearchResponse? res = await sdk.StudentPlacement
                 StartDate = DateOnly.Parse("2024-01-15"),
                 EndDate = DateOnly.Parse("2024-01-15"),
                 ArchivedAt = System.DateTime.Parse("2024-01-15T10:30:00Z").ToUniversalTime(),
+                AttendanceMinutesHT = 42,
+                AttendanceMinutesVT = 42,
+                AbsenceUnreportedMinutesHT = 42,
+                AbsenceUnreportedMinutesVT = 42,
+                AbsenceReportedMinutesHT = 42,
+                AbsenceReportedMinutesVT = 42,
+                AbsencePartialUnreportedMinutesHT = 42,
+                AbsencePartialUnreportedMinutesVT = 42,
+                AbsencePartialReportedMinutesHT = 42,
+                AbsencePartialReportedMinutesVT = 42,
             },
             Contains = new StudentPlacementSearchContains() {
                 Id = new List<string>() {
@@ -1035,6 +1375,36 @@ Models.Requests.StudentPlacementSearchResponse? res = await sdk.StudentPlacement
                 },
                 ArchiveYear = new List<string>() {
                     "example",
+                },
+                AttendanceMinutesHT = new List<long>() {
+                    42,
+                },
+                AttendanceMinutesVT = new List<long>() {
+                    42,
+                },
+                AbsenceUnreportedMinutesHT = new List<long>() {
+                    42,
+                },
+                AbsenceUnreportedMinutesVT = new List<long>() {
+                    42,
+                },
+                AbsenceReportedMinutesHT = new List<long>() {
+                    42,
+                },
+                AbsenceReportedMinutesVT = new List<long>() {
+                    42,
+                },
+                AbsencePartialUnreportedMinutesHT = new List<long>() {
+                    42,
+                },
+                AbsencePartialUnreportedMinutesVT = new List<long>() {
+                    42,
+                },
+                AbsencePartialReportedMinutesHT = new List<long>() {
+                    42,
+                },
+                AbsencePartialReportedMinutesVT = new List<long>() {
+                    42,
                 },
             },
             NotContains = new StudentPlacementSearchNotContains() {
@@ -1096,6 +1466,36 @@ Models.Requests.StudentPlacementSearchResponse? res = await sdk.StudentPlacement
                 ArchiveYear = new List<string>() {
                     "example",
                 },
+                AttendanceMinutesHT = new List<long>() {
+                    42,
+                },
+                AttendanceMinutesVT = new List<long>() {
+                    42,
+                },
+                AbsenceUnreportedMinutesHT = new List<long>() {
+                    42,
+                },
+                AbsenceUnreportedMinutesVT = new List<long>() {
+                    42,
+                },
+                AbsenceReportedMinutesHT = new List<long>() {
+                    42,
+                },
+                AbsenceReportedMinutesVT = new List<long>() {
+                    42,
+                },
+                AbsencePartialUnreportedMinutesHT = new List<long>() {
+                    42,
+                },
+                AbsencePartialUnreportedMinutesVT = new List<long>() {
+                    42,
+                },
+                AbsencePartialReportedMinutesHT = new List<long>() {
+                    42,
+                },
+                AbsencePartialReportedMinutesVT = new List<long>() {
+                    42,
+                },
             },
             Like = new StudentPlacementSearchLike() {
                 External = new StudentPlacementSearchLikeExternal() {
@@ -1136,6 +1536,16 @@ Models.Requests.StudentPlacementSearchResponse? res = await sdk.StudentPlacement
                 EndDate = true,
                 ArchiveYear = true,
                 ArchivedAt = true,
+                AttendanceMinutesHT = true,
+                AttendanceMinutesVT = true,
+                AbsenceUnreportedMinutesHT = true,
+                AbsenceUnreportedMinutesVT = true,
+                AbsenceReportedMinutesHT = true,
+                AbsenceReportedMinutesVT = true,
+                AbsencePartialUnreportedMinutesHT = true,
+                AbsencePartialUnreportedMinutesVT = true,
+                AbsencePartialReportedMinutesHT = true,
+                AbsencePartialReportedMinutesVT = true,
             },
             NotNull = new StudentPlacementSearchNotNull() {
                 Meta = new StudentPlacementSearchNotNullMeta() {
@@ -1156,6 +1566,16 @@ Models.Requests.StudentPlacementSearchResponse? res = await sdk.StudentPlacement
                 EndDate = true,
                 ArchiveYear = true,
                 ArchivedAt = true,
+                AttendanceMinutesHT = true,
+                AttendanceMinutesVT = true,
+                AbsenceUnreportedMinutesHT = true,
+                AbsenceUnreportedMinutesVT = true,
+                AbsenceReportedMinutesHT = true,
+                AbsenceReportedMinutesVT = true,
+                AbsencePartialUnreportedMinutesHT = true,
+                AbsencePartialUnreportedMinutesVT = true,
+                AbsencePartialReportedMinutesHT = true,
+                AbsencePartialReportedMinutesVT = true,
             },
             OrCondition = true,
         },
@@ -1216,6 +1636,16 @@ Models.Requests.StudentPlacementSearchResponse? res = await sdk.StudentPlacement
                 EndDate = DateOnly.Parse("2024-01-15"),
                 ArchiveYear = "example",
                 ArchivedAt = System.DateTime.Parse("2024-01-15T10:30:00Z").ToUniversalTime(),
+                AttendanceMinutesHT = 42,
+                AttendanceMinutesVT = 42,
+                AbsenceUnreportedMinutesHT = 42,
+                AbsenceUnreportedMinutesVT = 42,
+                AbsenceReportedMinutesHT = 42,
+                AbsenceReportedMinutesVT = 42,
+                AbsencePartialUnreportedMinutesHT = 42,
+                AbsencePartialUnreportedMinutesVT = 42,
+                AbsencePartialReportedMinutesHT = 42,
+                AbsencePartialReportedMinutesVT = 42,
             },
             NotEquals = new StudentPlacementSearchNotEquals() {
                 Id = "123e4567-e89b-12d3-a456-426614174000",
@@ -1243,6 +1673,16 @@ Models.Requests.StudentPlacementSearchResponse? res = await sdk.StudentPlacement
                 EndDate = DateOnly.Parse("2024-01-15"),
                 ArchiveYear = "example",
                 ArchivedAt = System.DateTime.Parse("2024-01-15T10:30:00Z").ToUniversalTime(),
+                AttendanceMinutesHT = 42,
+                AttendanceMinutesVT = 42,
+                AbsenceUnreportedMinutesHT = 42,
+                AbsenceUnreportedMinutesVT = 42,
+                AbsenceReportedMinutesHT = 42,
+                AbsenceReportedMinutesVT = 42,
+                AbsencePartialUnreportedMinutesHT = 42,
+                AbsencePartialUnreportedMinutesVT = 42,
+                AbsencePartialReportedMinutesHT = 42,
+                AbsencePartialReportedMinutesVT = 42,
             },
             GreaterThan = new StudentPlacementSearchGreaterThan() {
                 Meta = new StudentPlacementSearchGreaterThanMeta() {
@@ -1253,6 +1693,16 @@ Models.Requests.StudentPlacementSearchResponse? res = await sdk.StudentPlacement
                 StartDate = DateOnly.Parse("2024-01-15"),
                 EndDate = DateOnly.Parse("2024-01-15"),
                 ArchivedAt = System.DateTime.Parse("2024-01-15T10:30:00Z").ToUniversalTime(),
+                AttendanceMinutesHT = 42,
+                AttendanceMinutesVT = 42,
+                AbsenceUnreportedMinutesHT = 42,
+                AbsenceUnreportedMinutesVT = 42,
+                AbsenceReportedMinutesHT = 42,
+                AbsenceReportedMinutesVT = 42,
+                AbsencePartialUnreportedMinutesHT = 42,
+                AbsencePartialUnreportedMinutesVT = 42,
+                AbsencePartialReportedMinutesHT = 42,
+                AbsencePartialReportedMinutesVT = 42,
             },
             SmallerThan = new StudentPlacementSearchSmallerThan() {
                 Meta = new StudentPlacementSearchSmallerThanMeta() {
@@ -1263,6 +1713,16 @@ Models.Requests.StudentPlacementSearchResponse? res = await sdk.StudentPlacement
                 StartDate = DateOnly.Parse("2024-01-15"),
                 EndDate = DateOnly.Parse("2024-01-15"),
                 ArchivedAt = System.DateTime.Parse("2024-01-15T10:30:00Z").ToUniversalTime(),
+                AttendanceMinutesHT = 42,
+                AttendanceMinutesVT = 42,
+                AbsenceUnreportedMinutesHT = 42,
+                AbsenceUnreportedMinutesVT = 42,
+                AbsenceReportedMinutesHT = 42,
+                AbsenceReportedMinutesVT = 42,
+                AbsencePartialUnreportedMinutesHT = 42,
+                AbsencePartialUnreportedMinutesVT = 42,
+                AbsencePartialReportedMinutesHT = 42,
+                AbsencePartialReportedMinutesVT = 42,
             },
             GreaterOrEqual = new StudentPlacementSearchGreaterOrEqual() {
                 Meta = new StudentPlacementSearchGreaterOrEqualMeta() {
@@ -1273,6 +1733,16 @@ Models.Requests.StudentPlacementSearchResponse? res = await sdk.StudentPlacement
                 StartDate = DateOnly.Parse("2024-01-15"),
                 EndDate = DateOnly.Parse("2024-01-15"),
                 ArchivedAt = System.DateTime.Parse("2024-01-15T10:30:00Z").ToUniversalTime(),
+                AttendanceMinutesHT = 42,
+                AttendanceMinutesVT = 42,
+                AbsenceUnreportedMinutesHT = 42,
+                AbsenceUnreportedMinutesVT = 42,
+                AbsenceReportedMinutesHT = 42,
+                AbsenceReportedMinutesVT = 42,
+                AbsencePartialUnreportedMinutesHT = 42,
+                AbsencePartialUnreportedMinutesVT = 42,
+                AbsencePartialReportedMinutesHT = 42,
+                AbsencePartialReportedMinutesVT = 42,
             },
             SmallerOrEqual = new StudentPlacementSearchSmallerOrEqual() {
                 Meta = new StudentPlacementSearchSmallerOrEqualMeta() {
@@ -1283,6 +1753,16 @@ Models.Requests.StudentPlacementSearchResponse? res = await sdk.StudentPlacement
                 StartDate = DateOnly.Parse("2024-01-15"),
                 EndDate = DateOnly.Parse("2024-01-15"),
                 ArchivedAt = System.DateTime.Parse("2024-01-15T10:30:00Z").ToUniversalTime(),
+                AttendanceMinutesHT = 42,
+                AttendanceMinutesVT = 42,
+                AbsenceUnreportedMinutesHT = 42,
+                AbsenceUnreportedMinutesVT = 42,
+                AbsenceReportedMinutesHT = 42,
+                AbsenceReportedMinutesVT = 42,
+                AbsencePartialUnreportedMinutesHT = 42,
+                AbsencePartialUnreportedMinutesVT = 42,
+                AbsencePartialReportedMinutesHT = 42,
+                AbsencePartialReportedMinutesVT = 42,
             },
             Contains = new StudentPlacementSearchContains() {
                 Id = new List<string>() {
@@ -1342,6 +1822,36 @@ Models.Requests.StudentPlacementSearchResponse? res = await sdk.StudentPlacement
                 },
                 ArchiveYear = new List<string>() {
                     "example",
+                },
+                AttendanceMinutesHT = new List<long>() {
+                    42,
+                },
+                AttendanceMinutesVT = new List<long>() {
+                    42,
+                },
+                AbsenceUnreportedMinutesHT = new List<long>() {
+                    42,
+                },
+                AbsenceUnreportedMinutesVT = new List<long>() {
+                    42,
+                },
+                AbsenceReportedMinutesHT = new List<long>() {
+                    42,
+                },
+                AbsenceReportedMinutesVT = new List<long>() {
+                    42,
+                },
+                AbsencePartialUnreportedMinutesHT = new List<long>() {
+                    42,
+                },
+                AbsencePartialUnreportedMinutesVT = new List<long>() {
+                    42,
+                },
+                AbsencePartialReportedMinutesHT = new List<long>() {
+                    42,
+                },
+                AbsencePartialReportedMinutesVT = new List<long>() {
+                    42,
                 },
             },
             NotContains = new StudentPlacementSearchNotContains() {
@@ -1403,6 +1913,36 @@ Models.Requests.StudentPlacementSearchResponse? res = await sdk.StudentPlacement
                 ArchiveYear = new List<string>() {
                     "example",
                 },
+                AttendanceMinutesHT = new List<long>() {
+                    42,
+                },
+                AttendanceMinutesVT = new List<long>() {
+                    42,
+                },
+                AbsenceUnreportedMinutesHT = new List<long>() {
+                    42,
+                },
+                AbsenceUnreportedMinutesVT = new List<long>() {
+                    42,
+                },
+                AbsenceReportedMinutesHT = new List<long>() {
+                    42,
+                },
+                AbsenceReportedMinutesVT = new List<long>() {
+                    42,
+                },
+                AbsencePartialUnreportedMinutesHT = new List<long>() {
+                    42,
+                },
+                AbsencePartialUnreportedMinutesVT = new List<long>() {
+                    42,
+                },
+                AbsencePartialReportedMinutesHT = new List<long>() {
+                    42,
+                },
+                AbsencePartialReportedMinutesVT = new List<long>() {
+                    42,
+                },
             },
             Like = new StudentPlacementSearchLike() {
                 External = new StudentPlacementSearchLikeExternal() {
@@ -1443,6 +1983,16 @@ Models.Requests.StudentPlacementSearchResponse? res = await sdk.StudentPlacement
                 EndDate = true,
                 ArchiveYear = true,
                 ArchivedAt = true,
+                AttendanceMinutesHT = true,
+                AttendanceMinutesVT = true,
+                AbsenceUnreportedMinutesHT = true,
+                AbsenceUnreportedMinutesVT = true,
+                AbsenceReportedMinutesHT = true,
+                AbsenceReportedMinutesVT = true,
+                AbsencePartialUnreportedMinutesHT = true,
+                AbsencePartialUnreportedMinutesVT = true,
+                AbsencePartialReportedMinutesHT = true,
+                AbsencePartialReportedMinutesVT = true,
             },
             NotNull = new StudentPlacementSearchNotNull() {
                 Meta = new StudentPlacementSearchNotNullMeta() {
@@ -1463,6 +2013,16 @@ Models.Requests.StudentPlacementSearchResponse? res = await sdk.StudentPlacement
                 EndDate = true,
                 ArchiveYear = true,
                 ArchivedAt = true,
+                AttendanceMinutesHT = true,
+                AttendanceMinutesVT = true,
+                AbsenceUnreportedMinutesHT = true,
+                AbsenceUnreportedMinutesVT = true,
+                AbsenceReportedMinutesHT = true,
+                AbsenceReportedMinutesVT = true,
+                AbsencePartialUnreportedMinutesHT = true,
+                AbsencePartialUnreportedMinutesVT = true,
+                AbsencePartialReportedMinutesHT = true,
+                AbsencePartialReportedMinutesVT = true,
             },
             OrCondition = true,
         },

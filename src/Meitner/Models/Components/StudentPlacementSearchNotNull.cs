@@ -83,5 +83,65 @@ namespace Meitner.Models.Components
         /// </summary>
         [JsonProperty("archivedAt")]
         public bool? ArchivedAt { get; set; } = null;
+
+        /// <summary>
+        /// Minutes of presence in the autumn term (HT). Recalculated overnight from lesson attendance reports. Null means the total has not been calculated yet, not that there were no minutes. For placements archived before attendance was split by term, HT minutes are included in the corresponding VT field and this field is null.
+        /// </summary>
+        [JsonProperty("attendanceMinutesHT")]
+        public bool? AttendanceMinutesHT { get; set; } = null;
+
+        /// <summary>
+        /// Minutes of presence in the spring term (VT). Recalculated overnight from lesson attendance reports. Null means the total has not been calculated yet, not that there were no minutes. For placements archived before attendance was split by term, this total also includes HT minutes.
+        /// </summary>
+        [JsonProperty("attendanceMinutesVT")]
+        public bool? AttendanceMinutesVT { get; set; } = null;
+
+        /// <summary>
+        /// Minutes of unreported absence in the autumn term (HT). Recalculated overnight from lesson attendance reports. Null means the total has not been calculated yet, not that there were no minutes. For placements archived before attendance was split by term, HT minutes are included in the corresponding VT field and this field is null.
+        /// </summary>
+        [JsonProperty("absenceUnreportedMinutesHT")]
+        public bool? AbsenceUnreportedMinutesHT { get; set; } = null;
+
+        /// <summary>
+        /// Minutes of unreported absence in the spring term (VT). Recalculated overnight from lesson attendance reports. Null means the total has not been calculated yet, not that there were no minutes. For placements archived before attendance was split by term, this total also includes HT minutes.
+        /// </summary>
+        [JsonProperty("absenceUnreportedMinutesVT")]
+        public bool? AbsenceUnreportedMinutesVT { get; set; } = null;
+
+        /// <summary>
+        /// Minutes of reported absence in the autumn term (HT). Recalculated overnight from lesson attendance reports. Null means the total has not been calculated yet, not that there were no minutes. For placements archived before attendance was split by term, HT minutes are included in the corresponding VT field and this field is null.
+        /// </summary>
+        [JsonProperty("absenceReportedMinutesHT")]
+        public bool? AbsenceReportedMinutesHT { get; set; } = null;
+
+        /// <summary>
+        /// Minutes of reported absence in the spring term (VT). Recalculated overnight from lesson attendance reports. Null means the total has not been calculated yet, not that there were no minutes. For placements archived before attendance was split by term, this total also includes HT minutes.
+        /// </summary>
+        [JsonProperty("absenceReportedMinutesVT")]
+        public bool? AbsenceReportedMinutesVT { get; set; } = null;
+
+        /// <summary>
+        /// Minutes of partial unreported absence in the autumn term (HT). Recalculated overnight from lesson attendance reports. Null means the total has not been calculated yet, not that there were no minutes. For placements archived before attendance was split by term, HT minutes are included in the corresponding VT field and this field is null.
+        /// </summary>
+        [JsonProperty("absencePartialUnreportedMinutesHT")]
+        public bool? AbsencePartialUnreportedMinutesHT { get; set; } = null;
+
+        /// <summary>
+        /// Minutes of partial unreported absence in the spring term (VT). Recalculated overnight from lesson attendance reports. Null means the total has not been calculated yet, not that there were no minutes. For placements archived before attendance was split by term, this total also includes HT minutes.
+        /// </summary>
+        [JsonProperty("absencePartialUnreportedMinutesVT")]
+        public bool? AbsencePartialUnreportedMinutesVT { get; set; } = null;
+
+        /// <summary>
+        /// Minutes of partial reported absence in the autumn term (HT). Recalculated overnight from lesson attendance reports. Null means the total has not been calculated yet, not that there were no minutes. For placements archived before attendance was split by term, HT minutes are included in the corresponding VT field and this field is null.
+        /// </summary>
+        [JsonProperty("absencePartialReportedMinutesHT")]
+        public bool? AbsencePartialReportedMinutesHT { get; set; } = null;
+
+        /// <summary>
+        /// Minutes of partial reported absence in the spring term (VT). Recalculated overnight from lesson attendance reports. Null means the total has not been calculated yet, not that there were no minutes. For placements archived before attendance was split by term, this total also includes HT minutes.
+        /// </summary>
+        [JsonProperty("absencePartialReportedMinutesVT")]
+        public bool? AbsencePartialReportedMinutesVT { get; set; } = null;
     }
 }

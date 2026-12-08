@@ -1,24 +1,24 @@
 lockVersion: 2.0.0
 id: 91388079-51e0-4fb6-b48a-dd78e186eddb
 management:
-  docChecksum: 46242a2029bdf72b29d8881452e7c330
+  docChecksum: 41910b9c6b992df1657a0336f620477f
   docVersion: v1
-  speakeasyVersion: 1.811.0
-  generationVersion: 2.968.1
-  releaseVersion: 0.4.12
-  configChecksum: 510865843795498e8a003e6ad39c738f
+  speakeasyVersion: 1.813.4
+  generationVersion: 2.969.7
+  releaseVersion: 0.4.13
+  configChecksum: b5736d92e7e5b036d4155e3b10da9ca8
   repoURL: https://github.com/meitner-se/api-client-csharp.git
   installationURL: https://github.com/meitner-se/api-client-csharp
   published: true
 persistentEdits:
-  generation_id: 450d4d4a-1476-4687-9592-6f0bb68fa378
-  pristine_commit_hash: 61cb461d589bf440f3a33791e888718cc6c0a0a9
-  pristine_tree_hash: 96bf41058731f1a2d3a5db43e6267c35658aed92
+  generation_id: b99c572a-5912-4845-847b-31d5fbd3d364
+  pristine_commit_hash: 69c45f199851d82f06f6139b6f7c631f2c4514f5
+  pristine_tree_hash: 2e4984612be9fde80e70bda1f2d6dd7e4d21c30e
 features:
   csharp:
     additionalDependencies: 0.1.0
     constsAndDefaults: 0.0.3
-    core: 3.15.31
+    core: 3.15.33
     flattening: 2.81.3
     globalSecurity: 2.83.11
     globalSecurityCallbacks: 0.1.0
@@ -2937,8 +2937,8 @@ trackedFiles:
     pristine_git_object: 0458777417f31a028e12e716a26cb6ae78004981
   docs/Models/Components/StudentPlacement.md:
     id: ec984f048b4e
-    last_write_checksum: sha1:8a409a84e89f1e7c0ea0540c49072458b297fe84
-    pristine_git_object: 417d734a34d33a40682cdeeb09a357bccf608305
+    last_write_checksum: sha1:4c9ced93a07897f5f9d226d9df9c6af61a4bf142
+    pristine_git_object: 2f45b36cc4e9f25004bba425fb5405c05ba01dea
   docs/Models/Components/StudentPlacementCreate.md:
     id: 1fe7774ba2c8
     last_write_checksum: sha1:557ee2100c6714eecbcd916dc9eef87ca62255a2
@@ -2969,12 +2969,12 @@ trackedFiles:
     pristine_git_object: 0baf282b2192b15f81ccbb7a11312fe258b88c19
   docs/Models/Components/StudentPlacementFilter.md:
     id: faa43c9f0e04
-    last_write_checksum: sha1:14cd2489c2945e02fab0dfca739b3eecda9d1917
-    pristine_git_object: cd9df1bf53be1653f21235a5595b88c5d73364f1
+    last_write_checksum: sha1:e79a9f90b8337f44d8cf0ac07feeaa73d323aa9b
+    pristine_git_object: b84acbad56b9be53527321a8572cd7ddee661194
   docs/Models/Components/StudentPlacementFilterContains.md:
     id: 99b84dab32be
-    last_write_checksum: sha1:086bda675a7dfe0dcd5e0a676077c651bb60be38
-    pristine_git_object: 4117d28b3cf1c5a5d48a4e8a286c8b406f3607e3
+    last_write_checksum: sha1:9b4f3f7409bba2a05817e313a7f1efa16f149ec7
+    pristine_git_object: b5fbccfb4f41fcfdb2f2ed64f36f7ba8d2134280
   docs/Models/Components/StudentPlacementFilterContainsExternal.md:
     id: f6f1643298c3
     last_write_checksum: sha1:f99606adea49892c33424cb468357632ac7b947e
@@ -2985,8 +2985,8 @@ trackedFiles:
     pristine_git_object: 0461859820a10c84faf8532491d2a0be2ed0d40a
   docs/Models/Components/StudentPlacementFilterEquals.md:
     id: a4e71339bea6
-    last_write_checksum: sha1:b5d35b1512453d3232818f4b412459ddbb3d9909
-    pristine_git_object: 6a9e23e2597e3439d0b668eafe7050d3e69a243d
+    last_write_checksum: sha1:2be16fccc55365e762e3ce813708d23272eff9b9
+    pristine_git_object: a3f5902b4311cb65ff8197dd3ed6917f7475a223
   docs/Models/Components/StudentPlacementFilterEqualsExternal.md:
     id: 72dcdb92db25
     last_write_checksum: sha1:437d90adfc3a1342fcb378fe44cd6d1da7c34629
@@ -3009,8 +3009,8 @@ trackedFiles:
     pristine_git_object: 40592adb9e239f02e12e9b9d7b236f025c7042c4
   docs/Models/Components/StudentPlacementFilterGreaterOrEqual.md:
     id: 52643733bc5b
-    last_write_checksum: sha1:088e108e94f1c0664ee29bbf1ec06b5540c98779
-    pristine_git_object: 2ccc6ce7323b80fdd5c6a34c488366c02e6f9d43
+    last_write_checksum: sha1:9199beeaf53f68043ce866a5d3a0f3a497f1675e
+    pristine_git_object: 27c338613f99881a90633e9b74fd57a1aed9707e
   docs/Models/Components/StudentPlacementFilterGreaterOrEqualExternal.md:
     id: 2e066b1027b1
     last_write_checksum: sha1:70dab93d75433d77093c40f803d82a7821dc9d73
@@ -3021,8 +3021,8 @@ trackedFiles:
     pristine_git_object: fdd2146add442f9c3b307bccad4c61b316e8c924
   docs/Models/Components/StudentPlacementFilterGreaterThan.md:
     id: 5c2c87a2cccb
-    last_write_checksum: sha1:2beda6563ce1f042b959a60e6f64ace1017098e3
-    pristine_git_object: 012c054d794315d45dc83715ccfb563009eefd07
+    last_write_checksum: sha1:992228574b7ad9ae00323463f395ad057666ecae
+    pristine_git_object: 874c1be4afc58427b19b3ff3b23934efc2fab433
   docs/Models/Components/StudentPlacementFilterGreaterThanExternal.md:
     id: 1c9e91a09df6
     last_write_checksum: sha1:c2b091533c9b618db99ae2fcbb7158a45269fdb8
@@ -3045,8 +3045,8 @@ trackedFiles:
     pristine_git_object: 8596dc54aafa8bfb9f13a71fad344ec8f92336f8
   docs/Models/Components/StudentPlacementFilterNotContains.md:
     id: 2eec55b616b0
-    last_write_checksum: sha1:63a2447db2287a87577f173b8a18ccea66a939b2
-    pristine_git_object: 4f86870a759538f591cb7d4f9d198a4f006c79cc
+    last_write_checksum: sha1:b118cac25152e65b1cd46e4e3ead73248c876066
+    pristine_git_object: 2754e20e40ca3e23b5e57857bff7a9132b4e207e
   docs/Models/Components/StudentPlacementFilterNotContainsExternal.md:
     id: 244824b4005d
     last_write_checksum: sha1:a155c1103234b9690dd8a97a7a175423949e1754
@@ -3057,8 +3057,8 @@ trackedFiles:
     pristine_git_object: dc6a499635b419c0f6ee2c988f07a5135232088b
   docs/Models/Components/StudentPlacementFilterNotEquals.md:
     id: 536bc9efa2b6
-    last_write_checksum: sha1:801d89ecd5a951b1b0b18599014b4eb0394a8c4d
-    pristine_git_object: e379091c64f78cd56623937d6a552649dbfaee1e
+    last_write_checksum: sha1:1f5cc95bdfee0e49d6b9ac45633eac9932fbdcc0
+    pristine_git_object: 161dfd06f8f54075e8d2ce31f1f606e882f773d5
   docs/Models/Components/StudentPlacementFilterNotEqualsExternal.md:
     id: 06268fbea27f
     last_write_checksum: sha1:42a553d5a26779e2b27c58ed64dd03ae6e0e79c8
@@ -3093,8 +3093,8 @@ trackedFiles:
     pristine_git_object: dbe19bf43bd2ca6d4c86fe6985e9e361ab167c22
   docs/Models/Components/StudentPlacementFilterNotNull.md:
     id: 84529b535cf4
-    last_write_checksum: sha1:ae7681097cb617a6d2c44f524edf7cb2e5923c3e
-    pristine_git_object: 3cd6e672e1e3db43e6199f81cef97594cde05ec2
+    last_write_checksum: sha1:803e130a4fc9c19becb2267645d7cd221886b269
+    pristine_git_object: 112e10fa16cbcf11c66b5a9a39b57b68cf3ec271
   docs/Models/Components/StudentPlacementFilterNotNullExternal.md:
     id: 5b85c8cdfa72
     last_write_checksum: sha1:329cded754ff2ce9c4e4f094d56ecfba5fe3018d
@@ -3105,8 +3105,8 @@ trackedFiles:
     pristine_git_object: 671b10351886487f15f82b2b94420324c993648d
   docs/Models/Components/StudentPlacementFilterNull.md:
     id: 78ceb8050f32
-    last_write_checksum: sha1:b2edfd2684752fda670f157265f14ba43f3d5f6f
-    pristine_git_object: e33f45378b1019b48e71b1eb0c139dc0aa232818
+    last_write_checksum: sha1:b4c5acb49fd075109a2a64fc3044dcfbd97f0bf7
+    pristine_git_object: 561d4ef9bfee3cb05f1e758d595eee70d8e4aa91
   docs/Models/Components/StudentPlacementFilterNullExternal.md:
     id: 8c041541e6fd
     last_write_checksum: sha1:690d51ed261214afa4f8a7c61d4336bfb88e0bb5
@@ -3117,8 +3117,8 @@ trackedFiles:
     pristine_git_object: 9faba2d578b7e78058726448e5e559a2abd2b6ae
   docs/Models/Components/StudentPlacementFilterSmallerOrEqual.md:
     id: bddfac9f693e
-    last_write_checksum: sha1:57cd84775f73b233820000dba291717061615ae7
-    pristine_git_object: 99384a0ba1dfab417d75cf43ab7cd04a3d68e1c9
+    last_write_checksum: sha1:a5fb66bd6193755517efdf6f6be879b157e7bc80
+    pristine_git_object: ba6771ffe2d9554fa34ef3fb995fb43e8349110b
   docs/Models/Components/StudentPlacementFilterSmallerOrEqualExternal.md:
     id: 1adfbc491109
     last_write_checksum: sha1:5179cf338d6ec5b56dc55c7f0efe7436afad7ac8
@@ -3129,8 +3129,8 @@ trackedFiles:
     pristine_git_object: 8b2820f555c74ea18b65cfa2b52091a99926a6d7
   docs/Models/Components/StudentPlacementFilterSmallerThan.md:
     id: 89d39df93d64
-    last_write_checksum: sha1:56da276663135db1e49a3b9efd6501c5a3e25e75
-    pristine_git_object: 13e325c9a963c99e76f678f0fab5b0f39db39f8a
+    last_write_checksum: sha1:b17b9337c879bd04a7c6b25edb95f86430ac9232
+    pristine_git_object: f0f57673a45a436d28ad0ac9154b24ab99b58764
   docs/Models/Components/StudentPlacementFilterSmallerThanExternal.md:
     id: 769f7b52b796
     last_write_checksum: sha1:ea69c077dec7ec754dfb28c83b680b34b1872695
@@ -3141,8 +3141,8 @@ trackedFiles:
     pristine_git_object: 89b4ec83a3bd06a910b0d35b397c2ebf61a337a1
   docs/Models/Components/StudentPlacementList.md:
     id: 7073d321b4d2
-    last_write_checksum: sha1:2ba0f0f9854cb93a8a87d529204d0b941dd3b26d
-    pristine_git_object: 8cf8478b1c0e6d254161a28c975a91a962f50821
+    last_write_checksum: sha1:f0785a6c98c5cec59b596a6f13364a74fbf209ec
+    pristine_git_object: 7d86d1526df53105fdf6f995b022a18219fda8f9
   docs/Models/Components/StudentPlacementListPagination.md:
     id: 65a28960610a
     last_write_checksum: sha1:34002b3c743549e14f2d78c72f554944c6d0f8ea
@@ -3173,8 +3173,8 @@ trackedFiles:
     pristine_git_object: 7084c81aa70c5a28abe249b993868d5bc7142df5
   docs/Models/Components/StudentPlacementSearchContains.md:
     id: f738d2097111
-    last_write_checksum: sha1:fa5b320e5fcedd2ad257b9d98db94d60365a21f4
-    pristine_git_object: f60909003e5538b057f926665ee6e1c4983e4ef3
+    last_write_checksum: sha1:d4f4f954ec7570787f56feddd2f60f350fd4ddf2
+    pristine_git_object: 6fd4a3c1f1a2f6449f170d5a63e20c29328335fb
   docs/Models/Components/StudentPlacementSearchContainsExternal.md:
     id: b1cb298915a2
     last_write_checksum: sha1:df92e655381c527c750b69b40d49c95d5022291b
@@ -3185,8 +3185,8 @@ trackedFiles:
     pristine_git_object: adbb61c81770dd2a25aa44899d7d0c5840b0d62b
   docs/Models/Components/StudentPlacementSearchEquals.md:
     id: a5e0a73368de
-    last_write_checksum: sha1:f196ef14efe099b51aa4a842d5ce7748e1c17d19
-    pristine_git_object: d2358edf4f9cc1fc8b0f4417f54eb9346fa47233
+    last_write_checksum: sha1:a154736a2e2330cfdb9ab28bfdb5733872f33ad2
+    pristine_git_object: 774e91945134213d525bec60a0e1e3d6a431964b
   docs/Models/Components/StudentPlacementSearchEqualsExternal.md:
     id: ff9e02becfc1
     last_write_checksum: sha1:1b720611f890171a89c2710819c9b7860688f151
@@ -3209,12 +3209,12 @@ trackedFiles:
     pristine_git_object: 353b3f5a70966399dc718c91e9c3da064503b397
   docs/Models/Components/StudentPlacementSearchFilter.md:
     id: ce5528c7384b
-    last_write_checksum: sha1:38c137ba71a942f7b66502ad88c035031f42e4ec
-    pristine_git_object: 0bacd68c00e5ff364fb9fbce2fd4ae363f0b02b0
+    last_write_checksum: sha1:1471bf0b985c06a81c5bc33b04773a16f98ad266
+    pristine_git_object: f7f36089021b3822fbd47eb77c32dff5562f643c
   docs/Models/Components/StudentPlacementSearchGreaterOrEqual.md:
     id: 62cabc9ab917
-    last_write_checksum: sha1:94abdf151eb0f7a760be11fa32c59ad0a3ab7183
-    pristine_git_object: b964220b3e11d5b28786f3951e683746f5cbfd90
+    last_write_checksum: sha1:531e7fed78e7a25bffcc29553ff9be2539b9f037
+    pristine_git_object: 8e16789f417e7af4eeebeda75100b4b21f3f18e3
   docs/Models/Components/StudentPlacementSearchGreaterOrEqualExternal.md:
     id: b2e0781fd564
     last_write_checksum: sha1:d30a54e067f3462191a91662ab490fe8aec9b63a
@@ -3225,8 +3225,8 @@ trackedFiles:
     pristine_git_object: 48971079b4b392fbace28ad0ab3961691f9c9b77
   docs/Models/Components/StudentPlacementSearchGreaterThan.md:
     id: 6abc389d5555
-    last_write_checksum: sha1:11853826494c3900f60b96b2a5861bd736e94722
-    pristine_git_object: 3a49515c2cecde78840f322ee18b651d2dad0f2f
+    last_write_checksum: sha1:662012a40ab5a8be202cf698ffc43c521b491527
+    pristine_git_object: ba3ad0e8fe09432f43428546a627573590b23324
   docs/Models/Components/StudentPlacementSearchGreaterThanExternal.md:
     id: 42611a4871ee
     last_write_checksum: sha1:6c9cfdbb0319e2ca238e19df185938158007c558
@@ -3249,8 +3249,8 @@ trackedFiles:
     pristine_git_object: a05ec26335fee92152216c4b76e39dbd44eed405
   docs/Models/Components/StudentPlacementSearchNotContains.md:
     id: 86e21467730d
-    last_write_checksum: sha1:f40a890fe415434e5d361092156b9eeb0e5bb82c
-    pristine_git_object: 4d8b8dc6b85b41409bdd75264df33489adefbfac
+    last_write_checksum: sha1:51e6d428f264d3d03c4c438324f6005593e7a7cd
+    pristine_git_object: b138c07480814d8432da60fb564d906635500359
   docs/Models/Components/StudentPlacementSearchNotContainsExternal.md:
     id: ac4103a6f5b9
     last_write_checksum: sha1:3d742bfa0c05dd1c2dbb87b2438970b19264c660
@@ -3261,8 +3261,8 @@ trackedFiles:
     pristine_git_object: 0a065957b52830d0fd8b5defc82cc665824c703b
   docs/Models/Components/StudentPlacementSearchNotEquals.md:
     id: 5c98e4bea882
-    last_write_checksum: sha1:0c2c029fec1280a85b5f13c8728b337dd173cdbd
-    pristine_git_object: d4750dd11b6f5ecd2c75ee1f2ddf5cdf032ded1d
+    last_write_checksum: sha1:471948e370fb4bad31689c33faa36e682657e83f
+    pristine_git_object: 554776f6b1609e64235f5a0de8bb76a51fc72e8f
   docs/Models/Components/StudentPlacementSearchNotEqualsExternal.md:
     id: 13671a34a188
     last_write_checksum: sha1:b065fec1fc3a18022d44159453d6933543c1419f
@@ -3297,8 +3297,8 @@ trackedFiles:
     pristine_git_object: 636a2e20cf0a4e1bcb83b323f8fe86e392a39678
   docs/Models/Components/StudentPlacementSearchNotNull.md:
     id: 28fc78095d64
-    last_write_checksum: sha1:2f013d918033b9bdbf50fa43f7dafec507760d92
-    pristine_git_object: 017e1fff03021fb158b3630d0a373ca4ce41bd51
+    last_write_checksum: sha1:d3b2ef9fd06da11c9a717dc7bf55ba8ae8909249
+    pristine_git_object: 15f6244c6d81e7f0e4315a80900567eb861cc69b
   docs/Models/Components/StudentPlacementSearchNotNullExternal.md:
     id: 34e90c285dc2
     last_write_checksum: sha1:4c64aa8163c013b0e639cef8615863908b3b5654
@@ -3309,8 +3309,8 @@ trackedFiles:
     pristine_git_object: e08c563aad5762ecef5502fe134ffe883c2fe483
   docs/Models/Components/StudentPlacementSearchNull.md:
     id: fbef664bec6d
-    last_write_checksum: sha1:332bef5644ea7fc093d17ea9edfaf929e2ecc0d1
-    pristine_git_object: ff0473fc87ba147183ceb137d22d66a699113746
+    last_write_checksum: sha1:990ce1adea1eb21594cb17944448c596679398a3
+    pristine_git_object: 6b391a5cb3d597e42707002a68ac111baeeb2b17
   docs/Models/Components/StudentPlacementSearchNullExternal.md:
     id: a8672893bcad
     last_write_checksum: sha1:0dc94b1396f4536b34dc3b1a34810830b9e65f65
@@ -3325,16 +3325,16 @@ trackedFiles:
     pristine_git_object: 49bfc03ff4901e549b7b551cbe714f10b5772ebc
   docs/Models/Components/StudentPlacementSearchRequestBody.md:
     id: 46982bb42057
-    last_write_checksum: sha1:4b039b86661accce6c04134d99da3a2263ef9d35
-    pristine_git_object: 3a655717569e6ed322c5b03a7c46b8258ec75c4d
+    last_write_checksum: sha1:67c83f379f98a59f7357b259c830dae928f9a024
+    pristine_git_object: dd3d362329ae8778aa1aa7cf3677755a5be98b3c
   docs/Models/Components/StudentPlacementSearchResponse.md:
     id: 75690b2a07ca
-    last_write_checksum: sha1:90767c2fbf7d42deff2f7c7c712ab71e918405b7
-    pristine_git_object: f9b7863e0af9e21e814540032804875e2030dd63
+    last_write_checksum: sha1:5a3da5281cf9e089f1ade11fbc603a077ae8ed57
+    pristine_git_object: aff4800768fef15a657dbdceb035794c0c8f1244
   docs/Models/Components/StudentPlacementSearchSmallerOrEqual.md:
     id: 6eca08014698
-    last_write_checksum: sha1:2d1848982e700673362054b617e0fb05ec156114
-    pristine_git_object: 351f9e5d13fd5a8b739022b7116efe3b2812684b
+    last_write_checksum: sha1:8703861925c744d6c47b3165c7d96c7c08694323
+    pristine_git_object: 454b7d434eda1e295a3670a5f9a5e1695fa3cad5
   docs/Models/Components/StudentPlacementSearchSmallerOrEqualExternal.md:
     id: e2c278c1dc54
     last_write_checksum: sha1:5268564aab82b70afadff3e5bc95627af3810037
@@ -3345,8 +3345,8 @@ trackedFiles:
     pristine_git_object: c0c290d931e1f1485519d3e82f12d16f96c03576
   docs/Models/Components/StudentPlacementSearchSmallerThan.md:
     id: d31a95b6ff58
-    last_write_checksum: sha1:95305f3eec832352046941add919c42f26da4171
-    pristine_git_object: 5076cdeefcfc85514745fb6b594c94dc5a61cc48
+    last_write_checksum: sha1:507e32b859f5408a7013a74fe89924d4245fbbcb
+    pristine_git_object: 40a26c8651f1303b0a2bb0e23535bfd7b4b60d90
   docs/Models/Components/StudentPlacementSearchSmallerThanExternal.md:
     id: f1fb16af59b4
     last_write_checksum: sha1:4f01f5cec2bb3a58b29a60966c2034260750e7c0
@@ -4601,8 +4601,8 @@ trackedFiles:
     pristine_git_object: 0e7b156bb8511258e981a83302402c851e90a4e3
   docs/sdks/studentplacements/README.md:
     id: 93e93f975717
-    last_write_checksum: sha1:49946f5a8b81eb80b7d85757773d2a6b5487ee2d
-    pristine_git_object: 179429e40601f4a80da19575f712b3d1ea61d5fb
+    last_write_checksum: sha1:5e6229b9de598147790980ab56a08fb0ab1e7cc3
+    pristine_git_object: 558f3a574419b5605a3fb67c62bdb4cc6dc75993
   docs/sdks/students/README.md:
     id: 2511b9d05d46
     last_write_checksum: sha1:ff5f5b63f8053bc738ff5afa7681ec94042d6745
@@ -4657,8 +4657,8 @@ trackedFiles:
     pristine_git_object: 867c04dc7849b48dca7a5f1d0fca617650390eca
   src/Meitner/Meitner.csproj:
     id: a4d633b7165a
-    last_write_checksum: sha1:9ca1c630c32e3c455d2e0ef338f6c1583e3c1a4e
-    pristine_git_object: e48157231ddd8c7930c218b39edc5d5f376e600f
+    last_write_checksum: sha1:385c731596faffd44638efd651233c0664137f2e
+    pristine_git_object: ae7bc13e5695113c3eca807952f296d7b6502d60
   src/Meitner/MeitnerSDK.cs:
     id: df60ef816859
     last_write_checksum: sha1:954a8e3247428d671438089cf868ba263127a441
@@ -7549,8 +7549,8 @@ trackedFiles:
     pristine_git_object: f9160e3dcf13eecd842e435f384ee23df7a463ab
   src/Meitner/Models/Components/StudentPlacement.cs:
     id: 270d9a8a34d6
-    last_write_checksum: sha1:14ffb1f3b60f6b359c8d51a7d9a40adb798026ce
-    pristine_git_object: 06565d9ac1f31d0d0725b2cb846e3df3314a3cad
+    last_write_checksum: sha1:fbf3d68b446a003e829e68d6afc9b69e364ea917
+    pristine_git_object: 74cbe4a6cdcfeaefa990054ad8a2c0bfbb4e5289
   src/Meitner/Models/Components/StudentPlacementCreate.cs:
     id: 442edd70e562
     last_write_checksum: sha1:2ef64bc9285cd827fb4b966e513ff112803d9c38
@@ -7585,8 +7585,8 @@ trackedFiles:
     pristine_git_object: 045882b0add08e5787af01f28880825b40346fe2
   src/Meitner/Models/Components/StudentPlacementFilterContains.cs:
     id: 56c76a452001
-    last_write_checksum: sha1:333b575c08789de67bd5742b17dbc15127d57056
-    pristine_git_object: 5275d5caf3dc67da480ca5c00787c0342bae3663
+    last_write_checksum: sha1:84e1f5f7535ba96a9793c9c9697820687c1baf16
+    pristine_git_object: 2ec20ab30a6182b4dd2be31db06cb8c5fcec229d
   src/Meitner/Models/Components/StudentPlacementFilterContainsExternal.cs:
     id: 5635e4713203
     last_write_checksum: sha1:17e1612f44d15574c7c5603577b7d3511f6c79dd
@@ -7597,8 +7597,8 @@ trackedFiles:
     pristine_git_object: 99bb65b2e7113a7a0d048a79ee2cc3814d928dbe
   src/Meitner/Models/Components/StudentPlacementFilterEquals.cs:
     id: d202a4e4757b
-    last_write_checksum: sha1:55e7a9a3e5231a317c8aac7550b5320aadca0acd
-    pristine_git_object: 150bc24df5026a98da3f8aea50dd35b9a736674b
+    last_write_checksum: sha1:0e69fa46dd6d303c8285c59080d7a0ea54d4060c
+    pristine_git_object: 5c781fdcbebb59777169a28dcc3ed2be2879466c
   src/Meitner/Models/Components/StudentPlacementFilterEqualsExternal.cs:
     id: b7d8f5f9f253
     last_write_checksum: sha1:3d3dddd1b88a53882546e97a986de41628b32690
@@ -7621,8 +7621,8 @@ trackedFiles:
     pristine_git_object: 545fc90d4bd2f75ebdd516e729f1ca17848329a7
   src/Meitner/Models/Components/StudentPlacementFilterGreaterOrEqual.cs:
     id: 2361744b4aba
-    last_write_checksum: sha1:3535f74d5ed3d1fbc3e1528c6529a9fce393525a
-    pristine_git_object: 0c30b0eda896ca971dca80b5804b9a5647d9eaf2
+    last_write_checksum: sha1:ff0eb36795d0cf0a86e633fa3a1b90335eab79f5
+    pristine_git_object: 5cb0a50a9ef8085bd76d1cf0a4db55ed11581848
   src/Meitner/Models/Components/StudentPlacementFilterGreaterOrEqualExternal.cs:
     id: 89d725b9f41a
     last_write_checksum: sha1:8d766bceed1ba4f66ac6840fb1118fcb2f715e80
@@ -7633,8 +7633,8 @@ trackedFiles:
     pristine_git_object: 2ba34a29be35a68bc96854c4d39087b94838f56e
   src/Meitner/Models/Components/StudentPlacementFilterGreaterThan.cs:
     id: 34a8fee96114
-    last_write_checksum: sha1:82b324f55d840c10b69ca2e6dff58f55d744c9db
-    pristine_git_object: 1c7280571163b030b0972a1826a6c590a66579f5
+    last_write_checksum: sha1:1df67d49b69fc9d23c326bcb0bd924e0c4e67094
+    pristine_git_object: 483f00cc7f4ec15bdb9b526a9aa29666bafb28d3
   src/Meitner/Models/Components/StudentPlacementFilterGreaterThanExternal.cs:
     id: 134c54081bb6
     last_write_checksum: sha1:5e5a26004b23f4c8081656ef88c8364ed713df6a
@@ -7657,8 +7657,8 @@ trackedFiles:
     pristine_git_object: 41acc2e925d1cd15ba959cad4a340dd84d99c127
   src/Meitner/Models/Components/StudentPlacementFilterNotContains.cs:
     id: 543c6d9f5690
-    last_write_checksum: sha1:e52f72443f7002e146f4ba3156befe4c353a5cea
-    pristine_git_object: 7ecc4d8a19577a7200b0817d6a7b92864bd4f374
+    last_write_checksum: sha1:11095eb425514e6120fc6f2ec96867300f39c6f0
+    pristine_git_object: 39f2d4eab0d4586617e790ed9e486d23198f860c
   src/Meitner/Models/Components/StudentPlacementFilterNotContainsExternal.cs:
     id: 9ae13786e40d
     last_write_checksum: sha1:c0d2c6c07c6f73b71be9c60a6b21e4ffc0abb1fb
@@ -7669,8 +7669,8 @@ trackedFiles:
     pristine_git_object: e73319f13cc5f3e153af6bc69497a83c0a592120
   src/Meitner/Models/Components/StudentPlacementFilterNotEquals.cs:
     id: e147a5f45df3
-    last_write_checksum: sha1:cc8da9082199c2586018a03d6025dc3672c7770f
-    pristine_git_object: d4bc39e25b1b77eae347a462374bb249c4d92f27
+    last_write_checksum: sha1:0fb5ded889e16c105c857c14f125fd67fbe70356
+    pristine_git_object: 7eb446b575463471e7c202d32caa22b1fe0d24eb
   src/Meitner/Models/Components/StudentPlacementFilterNotEqualsExternal.cs:
     id: 8611841d548f
     last_write_checksum: sha1:86ab3b52e570b2435c686b76e2b027eecfab32c2
@@ -7705,8 +7705,8 @@ trackedFiles:
     pristine_git_object: 419f23f90ef1e4a380427213e5092ebda9330edc
   src/Meitner/Models/Components/StudentPlacementFilterNotNull.cs:
     id: c89b776bcbe7
-    last_write_checksum: sha1:d762e555ab8e3bfc8652ef4b87b6f03431817f29
-    pristine_git_object: def5cd5d08141f46ab6ce1b247269b9351d27982
+    last_write_checksum: sha1:9612bca8b8781fa0b089306e511947f1bf34b84b
+    pristine_git_object: f5829957ecda428c597e0af3f0eee14bb1b8718e
   src/Meitner/Models/Components/StudentPlacementFilterNotNullExternal.cs:
     id: d7ba48d71b93
     last_write_checksum: sha1:1b4f5eb57f39cf2827d82e13823a03e2d875c280
@@ -7717,8 +7717,8 @@ trackedFiles:
     pristine_git_object: 504caa27d623a39ef5f9a6983ec615bececbb7cf
   src/Meitner/Models/Components/StudentPlacementFilterNull.cs:
     id: e605d4de0cb9
-    last_write_checksum: sha1:ff0ea2c5ba6b75261075185f83dadec91b94b9ed
-    pristine_git_object: 80f39004a6264b900d65dfe4b9f81eba1aba889c
+    last_write_checksum: sha1:3bdd85da19a7cf9f377bcd33d29e25bd5d715e8e
+    pristine_git_object: 739cccfe3c77d056c16fee02cd294df6ba3ac298
   src/Meitner/Models/Components/StudentPlacementFilterNullExternal.cs:
     id: 0646e23ef82b
     last_write_checksum: sha1:e796d91f86d394835b0c5246182ad055608822ec
@@ -7729,8 +7729,8 @@ trackedFiles:
     pristine_git_object: 964b2394ad8ede53100b9489547537266e6db125
   src/Meitner/Models/Components/StudentPlacementFilterSmallerOrEqual.cs:
     id: 0096fb6c8d54
-    last_write_checksum: sha1:0b66c08b3acf0b2f02e05e6d7e403aa5e4fc1c4e
-    pristine_git_object: f85c6f661115b5b02d59dbe4c28261a4d157f92d
+    last_write_checksum: sha1:8337d1f8d77c0408783b67021a85a7c7bea378b5
+    pristine_git_object: 1e025d413c597f0c6778140b39937a196baf0ae5
   src/Meitner/Models/Components/StudentPlacementFilterSmallerOrEqualExternal.cs:
     id: 2a370d742207
     last_write_checksum: sha1:b3d64f9847ede453b9df9e1846093629790456f9
@@ -7741,8 +7741,8 @@ trackedFiles:
     pristine_git_object: d2c5e22328808ee883c4a770331bc4601c2a0df8
   src/Meitner/Models/Components/StudentPlacementFilterSmallerThan.cs:
     id: 07e83ecca835
-    last_write_checksum: sha1:e2cccb951ad7d5ebf4e6d79d1689ad190fef52c4
-    pristine_git_object: d71cc748fcdd511f30324b0e456124b96e4dfdae
+    last_write_checksum: sha1:d91445af6548e9222af716f7aad61a5e4fc92323
+    pristine_git_object: 295c6cd0617d9a49a0fba37149a2c6da68bc2893
   src/Meitner/Models/Components/StudentPlacementFilterSmallerThanExternal.cs:
     id: 73c928fa1692
     last_write_checksum: sha1:06877bb0525d1f80c6a9b056b60cddd54ea02e34
@@ -7785,8 +7785,8 @@ trackedFiles:
     pristine_git_object: 6caf0ddc610dacf3072eab5ae3910855eae66ccd
   src/Meitner/Models/Components/StudentPlacementSearchContains.cs:
     id: b69d54e36df5
-    last_write_checksum: sha1:dae86d92d3036d598dd2119a802e215761bb4f5c
-    pristine_git_object: 81c7d83d163ede2620b7a768b824afe9e3aa8550
+    last_write_checksum: sha1:69427d65cfb909af0db6d481ad1c016ea756e75b
+    pristine_git_object: b3f865cd4bb25a20682f92733460270a21b2ae33
   src/Meitner/Models/Components/StudentPlacementSearchContainsExternal.cs:
     id: 5fbbcde0cd50
     last_write_checksum: sha1:863a29a50148d273e7da686a9efe9ee1e7a2807d
@@ -7797,8 +7797,8 @@ trackedFiles:
     pristine_git_object: 5ccbb37fa58e56c8cd49a54f4fc15fdc1bd6b49c
   src/Meitner/Models/Components/StudentPlacementSearchEquals.cs:
     id: e2be0f49fe7e
-    last_write_checksum: sha1:616917b4257a59688d664d5351d12c2443449a2f
-    pristine_git_object: 859d7c1eaf910a32db146a8591320254f63a802f
+    last_write_checksum: sha1:b25e07b952152d70f1922e6b0fd089ccdcd88e3c
+    pristine_git_object: 495c9a4482a5f16f488ab5821b9af452cebaf0e8
   src/Meitner/Models/Components/StudentPlacementSearchEqualsExternal.cs:
     id: 5fe6abd82651
     last_write_checksum: sha1:100a7d749d17ca77dca27ef8eb6750f4171d412b
@@ -7825,8 +7825,8 @@ trackedFiles:
     pristine_git_object: 2d2a9a694f30ed2afb512f4cbaed4c73267ccdf8
   src/Meitner/Models/Components/StudentPlacementSearchGreaterOrEqual.cs:
     id: 8db47ca05bf8
-    last_write_checksum: sha1:07e3f04847677bd279f5c5e6c66b4b4464efd46c
-    pristine_git_object: 3fdf482a78068ae2c9d25d532b153026420a402b
+    last_write_checksum: sha1:ee032652e739cc1631b88c5f9779387151816fd5
+    pristine_git_object: df652a2080fc8a007aac54dbe26be477c67ddc41
   src/Meitner/Models/Components/StudentPlacementSearchGreaterOrEqualExternal.cs:
     id: 1efde6fdd025
     last_write_checksum: sha1:21aab824fe5c51ff1e3f66d23ba98749c7f92e4c
@@ -7837,8 +7837,8 @@ trackedFiles:
     pristine_git_object: 48f078b7b68835dca30b49a207b789dd8729572d
   src/Meitner/Models/Components/StudentPlacementSearchGreaterThan.cs:
     id: 258b1b0b82fa
-    last_write_checksum: sha1:2d33dc04ecd85c1a81d8056eb0e2dc5c61844ec0
-    pristine_git_object: d9d9525116364a894515b3cf8d1388c8ee1304ff
+    last_write_checksum: sha1:1cf3796679aacd6520b47c7f47f4f13a0efded15
+    pristine_git_object: b607756a4ab5249c9a4086349e73333ac1b3726b
   src/Meitner/Models/Components/StudentPlacementSearchGreaterThanExternal.cs:
     id: 677c1de303fb
     last_write_checksum: sha1:3106936f6ec3c5b8486b14d01a7c59249f873900
@@ -7861,8 +7861,8 @@ trackedFiles:
     pristine_git_object: bcfeb0b37e411c31bf08cfa32c9bf3ddaa2044f8
   src/Meitner/Models/Components/StudentPlacementSearchNotContains.cs:
     id: e171858d4e02
-    last_write_checksum: sha1:fe598c3faec09ca64fc1258a64dea244e3a33b52
-    pristine_git_object: 2ea7362779919702f69ea97f183e6fe69b243c5f
+    last_write_checksum: sha1:205b01bd6496608b1cff87c12ba0050b4bed906d
+    pristine_git_object: 78ebb28d74869e8babf715d7be6ae0776e2ac9ef
   src/Meitner/Models/Components/StudentPlacementSearchNotContainsExternal.cs:
     id: d9efae29eccc
     last_write_checksum: sha1:85903ddd56f2e180a5fa1bef291c52eb6b0b3bf2
@@ -7873,8 +7873,8 @@ trackedFiles:
     pristine_git_object: 3566f19db11f8a5e44bcd39eb9b3600dd54e08dc
   src/Meitner/Models/Components/StudentPlacementSearchNotEquals.cs:
     id: 4b0c8796e6a8
-    last_write_checksum: sha1:c05de6d7755ffc88f4f51b129c80cce12a6cbefc
-    pristine_git_object: 095cb74e6b8968851a1c02c03a43a40bde9a991b
+    last_write_checksum: sha1:f1717b07c01ece06eb13009f01c5d3c2e91ac8fa
+    pristine_git_object: d37949d60bbc44d3eb89032019f68a0cf51754a6
   src/Meitner/Models/Components/StudentPlacementSearchNotEqualsExternal.cs:
     id: 2d36d20db04e
     last_write_checksum: sha1:2bb3d6d8f21f1ab020aa33cc67b5873c28d045f3
@@ -7909,8 +7909,8 @@ trackedFiles:
     pristine_git_object: e42a232c4676f2c86087f0bc067810aab4f049a2
   src/Meitner/Models/Components/StudentPlacementSearchNotNull.cs:
     id: 2690aaaa204f
-    last_write_checksum: sha1:277abe49502a3e9a088a51747193175a2052e26e
-    pristine_git_object: d807f701f6af0283c07c126fbed4c14bfce4003e
+    last_write_checksum: sha1:9c84dc0dced391c7bdfd6aa74311aeb121065551
+    pristine_git_object: d2a15e7df0212b8f959df16df423cbb84fa879d1
   src/Meitner/Models/Components/StudentPlacementSearchNotNullExternal.cs:
     id: e1faef698487
     last_write_checksum: sha1:0603c5f00350ae1e5db7045d3a33ce1571e13fe0
@@ -7921,8 +7921,8 @@ trackedFiles:
     pristine_git_object: 0a1854a8fd50ee7e1c2649f8b67632857d7a75fd
   src/Meitner/Models/Components/StudentPlacementSearchNull.cs:
     id: ebea664ed102
-    last_write_checksum: sha1:714ccb27777a8a7aed8bca0286e3b0ed4858fc3d
-    pristine_git_object: 51ddfe743a28adb63cd8c59efa8032a377d85789
+    last_write_checksum: sha1:9da635ae289d4d83bb029bc32bf8051d26fb92fe
+    pristine_git_object: ca730733b6e912b67ab532f406f05b76050e6d72
   src/Meitner/Models/Components/StudentPlacementSearchNullExternal.cs:
     id: efe36fd30e34
     last_write_checksum: sha1:ea92a6393086459785316bf3e3ea0b6da0f499fd
@@ -7945,8 +7945,8 @@ trackedFiles:
     pristine_git_object: 8dec73197816b51d26320e289fe84ade8dc1ef6d
   src/Meitner/Models/Components/StudentPlacementSearchSmallerOrEqual.cs:
     id: b8ca2662c086
-    last_write_checksum: sha1:44b5752a5a56c59e0284d077c764e103c5ac7503
-    pristine_git_object: 697b0cd015cbfba7f6bb11cd2661793237c19426
+    last_write_checksum: sha1:555030ebc79230f2288847dcfc6ff7af5d3047b6
+    pristine_git_object: 380604a9cbaca821d9e06f711d42cc10d0830884
   src/Meitner/Models/Components/StudentPlacementSearchSmallerOrEqualExternal.cs:
     id: ee0890ac701e
     last_write_checksum: sha1:d54b38a2036227d48a2aa218145f9420465e04a4
@@ -7957,8 +7957,8 @@ trackedFiles:
     pristine_git_object: d9e1c4112aad2c00daaf6e5c453f8daf2595f8e5
   src/Meitner/Models/Components/StudentPlacementSearchSmallerThan.cs:
     id: 4e52bd899851
-    last_write_checksum: sha1:0f76026e944a9772ee211e6814735df62ee91c17
-    pristine_git_object: 5fd47b1eebf1c512df1daf2290d9bf6c37355d9c
+    last_write_checksum: sha1:2ea127ac255bda70ea288f3c80b59ad8b4308fef
+    pristine_git_object: 07394e35dd518d39bcfc977e050d75cec3c70684
   src/Meitner/Models/Components/StudentPlacementSearchSmallerThanExternal.cs:
     id: c484ca472c58
     last_write_checksum: sha1:e82e199618c14d6a3bc5e42f9988f4fe372bb692
@@ -9193,8 +9193,8 @@ trackedFiles:
     pristine_git_object: 1ebf727673c37aa3ae83fef806fe8990bcd1f782
   src/Meitner/SDKConfig.cs:
     id: 76b7b2320f7e
-    last_write_checksum: sha1:f70c75ac2d23e329066088b44b231ac7db504196
-    pristine_git_object: d14c512b2539c6d9f17b7d9ffef9fc4ab9b906ea
+    last_write_checksum: sha1:50c5165c19f2cd5280151c876cec9c5301961bca
+    pristine_git_object: 11e9d63d53c169754dc6280c45121c8a80dcd9cb
   src/Meitner/Schools.cs:
     id: 123ea3045683
     last_write_checksum: sha1:362768d734803feeee3a9fe720b82c148054ab56
@@ -9213,16 +9213,16 @@ trackedFiles:
     pristine_git_object: 6a490490df66bcc0308fc43bc9f8b0af46ce497f
   src/Meitner/Utils/AnyDeserializer.cs:
     id: 1c08732b40d4
-    last_write_checksum: sha1:e27998a5dde756cd6702e1bb2994bc430f2502d1
-    pristine_git_object: df4762121449a817fd28001d8f2d6d690cc53bd6
+    last_write_checksum: sha1:59160467817226c1654c541697885c369c12d347
+    pristine_git_object: cf47bab129dadd9760f67f3ccbc79311448aa2b1
   src/Meitner/Utils/BigIntStrConverter.cs:
     id: e277332aedbc
     last_write_checksum: sha1:fe6ec64d039a5ca3bfe027bbd054bb3a85e99f20
     pristine_git_object: b6fc27aa15229bb5ebefc4d9b9820f2b09458034
   src/Meitner/Utils/Constants.cs:
     id: 7bbeab0ba4b4
-    last_write_checksum: sha1:988431c85f8c881a576d1871320003d337c65512
-    pristine_git_object: 94f692462954f8ce54b057c38078ade5a3cb1909
+    last_write_checksum: sha1:8734b8133724ec283d96e4b6fa235c70105d8b5a
+    pristine_git_object: 632ffe408bb0fe8c95248d96067e16c35df905e4
   src/Meitner/Utils/DecimalStrConverter.cs:
     id: 42954e25c852
     last_write_checksum: sha1:e64015d0352c7041f3ec262e188f9c75ccc298f5
@@ -9257,8 +9257,8 @@ trackedFiles:
     pristine_git_object: 6109a7c69752ccc65594b9493a8cb53a55f9b0f4
   src/Meitner/Utils/RequestBodySerializer.cs:
     id: 1e9420d47513
-    last_write_checksum: sha1:b702ff7cfab834ff7c40f4e084cafc05bce590de
-    pristine_git_object: 0791af488ff94e9a5a7208686a21b0f645d7b04d
+    last_write_checksum: sha1:3af32046da568c48544ce6074763884d22ce115b
+    pristine_git_object: f0ab7f32f509676c5171019985dcf4510f401ba6
   src/Meitner/Utils/ResponseBodyDeserializer.cs:
     id: 9432bb29d2f0
     last_write_checksum: sha1:78b5d88b737f2a480c6f845713e224844ad9e250
@@ -9289,8 +9289,8 @@ trackedFiles:
     pristine_git_object: 7ecb0aa8c3591ebbdf6e1b03cf2b25358ddffae6
   src/Meitner/Utils/Utilities.cs:
     id: fb4447c08379
-    last_write_checksum: sha1:a2fd70b1e4e78c0cd617463210318b805ef42139
-    pristine_git_object: 80b4bde6b2d1658738e780087f997292c8b53d6a
+    last_write_checksum: sha1:4d7f461616ee104e1370fc8632e6145ee815ae13
+    pristine_git_object: 939a12c6ecb267f4966070099f084ce38098472a
 examples:
   SchoolList:
     responseExample:
@@ -10953,7 +10953,7 @@ examples:
           offset: 0
       responses:
         "200":
-          application/json: {"data": [{"id": "123e4567-e89b-12d3-a456-426614174000", "meta": {"createdAt": "2024-01-15T10:30:00Z", "createdBy": "987fcdeb-51a2-43d1-b567-123456789abc", "updatedAt": "2024-01-15T14:45:00Z", "updatedBy": "987fcdeb-51a2-43d1-b567-123456789abc"}, "external": {"sourceID": "12345678", "source": "ExternalIntegrationAPI"}, "studentID": "123e4567-e89b-12d3-a456-426614174000", "schoolID": "123e4567-e89b-12d3-a456-426614174000", "schoolType": "GR", "schoolYear": "1", "hasChildcare": true, "childcareMaxHours": 15, "motherTongue": "ARA", "modernLanguageAlternative": "EN", "swedishAsSecondLanguage": false, "motherTongueEntitled": false, "motherTongueParticipates": false, "modernLanguageInSchoolChoice": "DEU", "modernLanguageInLanguageChoice": "FRA", "startDate": "2024-08-01", "endDate": "2025-08-01", "archiveYear": "2024_2025", "archivedAt": "2024-08-01T00:00:00Z"}], "pagination": {"offset": 0, "limit": 1, "total": 100}}
+          application/json: {"data": [{"id": "123e4567-e89b-12d3-a456-426614174000", "meta": {"createdAt": "2024-01-15T10:30:00Z", "createdBy": "987fcdeb-51a2-43d1-b567-123456789abc", "updatedAt": "2024-01-15T14:45:00Z", "updatedBy": "987fcdeb-51a2-43d1-b567-123456789abc"}, "external": {"sourceID": "12345678", "source": "ExternalIntegrationAPI"}, "studentID": "123e4567-e89b-12d3-a456-426614174000", "schoolID": "123e4567-e89b-12d3-a456-426614174000", "schoolType": "GR", "schoolYear": "1", "hasChildcare": true, "childcareMaxHours": 15, "motherTongue": "ARA", "modernLanguageAlternative": "EN", "swedishAsSecondLanguage": false, "motherTongueEntitled": false, "motherTongueParticipates": false, "modernLanguageInSchoolChoice": "DEU", "modernLanguageInLanguageChoice": "FRA", "startDate": "2024-08-01", "endDate": "2025-08-01", "archiveYear": "2024_2025", "archivedAt": "2024-08-01T00:00:00Z", "attendanceMinutesHT": 240, "attendanceMinutesVT": 240, "absenceUnreportedMinutesHT": 45, "absenceUnreportedMinutesVT": 45, "absenceReportedMinutesHT": 30, "absenceReportedMinutesVT": 30, "absencePartialUnreportedMinutesHT": 15, "absencePartialUnreportedMinutesVT": 15, "absencePartialReportedMinutesHT": 10, "absencePartialReportedMinutesVT": 10}], "pagination": {"offset": 0, "limit": 1, "total": 100}}
     errorExample:
       parameters:
         query:
@@ -10980,7 +10980,7 @@ examples:
         application/json: {"external": {"sourceID": "12345678"}, "studentID": "123e4567-e89b-12d3-a456-426614174000", "schoolID": "123e4567-e89b-12d3-a456-426614174000", "schoolType": "GR", "schoolYear": "1", "hasChildcare": true, "childcareMaxHours": 15, "motherTongue": "ARA", "modernLanguageAlternative": "EN", "swedishAsSecondLanguage": false, "motherTongueEntitled": false, "motherTongueParticipates": false, "modernLanguageInSchoolChoice": "DEU", "modernLanguageInLanguageChoice": "FRA", "startDate": "2024-08-01", "endDate": "2025-08-01"}
       responses:
         "201":
-          application/json: {"id": "123e4567-e89b-12d3-a456-426614174000", "meta": {"createdAt": "2024-01-15T10:30:00Z", "createdBy": "987fcdeb-51a2-43d1-b567-123456789abc", "updatedAt": "2024-01-15T14:45:00Z", "updatedBy": "987fcdeb-51a2-43d1-b567-123456789abc"}, "external": {"sourceID": "12345678", "source": "ExternalIntegrationAPI"}, "studentID": "123e4567-e89b-12d3-a456-426614174000", "schoolID": "123e4567-e89b-12d3-a456-426614174000", "schoolType": "GR", "schoolYear": "1", "hasChildcare": true, "childcareMaxHours": 15, "motherTongue": "SWE", "modernLanguageAlternative": "EN", "swedishAsSecondLanguage": false, "motherTongueEntitled": false, "motherTongueParticipates": false, "modernLanguageInSchoolChoice": "deu", "modernLanguageInLanguageChoice": "fra", "startDate": "2024-08-01", "endDate": "2025-08-01", "archiveYear": "2024_2025", "archivedAt": "2024-08-01T00:00:00Z"}
+          application/json: {"id": "123e4567-e89b-12d3-a456-426614174000", "meta": {"createdAt": "2024-01-15T10:30:00Z", "createdBy": "987fcdeb-51a2-43d1-b567-123456789abc", "updatedAt": "2024-01-15T14:45:00Z", "updatedBy": "987fcdeb-51a2-43d1-b567-123456789abc"}, "external": {"sourceID": "12345678", "source": "ExternalIntegrationAPI"}, "studentID": "123e4567-e89b-12d3-a456-426614174000", "schoolID": "123e4567-e89b-12d3-a456-426614174000", "schoolType": "GR", "schoolYear": "1", "hasChildcare": true, "childcareMaxHours": 15, "motherTongue": "SWE", "modernLanguageAlternative": "EN", "swedishAsSecondLanguage": false, "motherTongueEntitled": false, "motherTongueParticipates": false, "modernLanguageInSchoolChoice": "deu", "modernLanguageInLanguageChoice": "fra", "startDate": "2024-08-01", "endDate": "2025-08-01", "archiveYear": "2024_2025", "archivedAt": "2024-08-01T00:00:00Z", "attendanceMinutesHT": 240, "attendanceMinutesVT": 240, "absenceUnreportedMinutesHT": 45, "absenceUnreportedMinutesVT": 45, "absenceReportedMinutesHT": 30, "absenceReportedMinutesVT": 30, "absencePartialUnreportedMinutesHT": 15, "absencePartialUnreportedMinutesVT": 15, "absencePartialReportedMinutesHT": 10, "absencePartialReportedMinutesVT": 10}
         "400":
           application/json: {"error": {"code": "BadRequest", "message": "The request contains invalid parameters or malformed data", "requestID": "550e8400-e29b-41d4-a716-446655440000"}}
         "401":
@@ -11002,7 +11002,7 @@ examples:
         application/json: {"external": {"sourceID": "12345678"}, "studentID": "123e4567-e89b-12d3-a456-426614174000", "schoolID": "123e4567-e89b-12d3-a456-426614174000", "schoolType": "GR", "schoolYear": "1", "hasChildcare": true, "childcareMaxHours": 15, "motherTongue": "SWE", "modernLanguageAlternative": "EN", "swedishAsSecondLanguage": false, "motherTongueEntitled": false, "motherTongueParticipates": false, "modernLanguageInSchoolChoice": "deu", "modernLanguageInLanguageChoice": "fra", "startDate": "2024-08-01", "endDate": "2025-08-01"}
       responses:
         "201":
-          application/json: {"id": "123e4567-e89b-12d3-a456-426614174000", "meta": {"createdAt": "2024-01-15T10:30:00Z", "createdBy": "987fcdeb-51a2-43d1-b567-123456789abc", "updatedAt": "2024-01-15T14:45:00Z", "updatedBy": "987fcdeb-51a2-43d1-b567-123456789abc"}, "external": {"sourceID": "12345678", "source": "ExternalIntegrationAPI"}, "studentID": "123e4567-e89b-12d3-a456-426614174000", "schoolID": "123e4567-e89b-12d3-a456-426614174000", "schoolType": "GR", "schoolYear": "1", "hasChildcare": true, "childcareMaxHours": 15, "motherTongue": "ARA", "modernLanguageAlternative": "EN", "swedishAsSecondLanguage": false, "motherTongueEntitled": false, "motherTongueParticipates": false, "modernLanguageInSchoolChoice": "DEU", "modernLanguageInLanguageChoice": "FRA", "startDate": "2024-08-01", "endDate": "2025-08-01", "archiveYear": "2024_2025", "archivedAt": "2024-08-01T00:00:00Z"}
+          application/json: {"id": "123e4567-e89b-12d3-a456-426614174000", "meta": {"createdAt": "2024-01-15T10:30:00Z", "createdBy": "987fcdeb-51a2-43d1-b567-123456789abc", "updatedAt": "2024-01-15T14:45:00Z", "updatedBy": "987fcdeb-51a2-43d1-b567-123456789abc"}, "external": {"sourceID": "12345678", "source": "ExternalIntegrationAPI"}, "studentID": "123e4567-e89b-12d3-a456-426614174000", "schoolID": "123e4567-e89b-12d3-a456-426614174000", "schoolType": "GR", "schoolYear": "1", "hasChildcare": true, "childcareMaxHours": 15, "motherTongue": "ARA", "modernLanguageAlternative": "EN", "swedishAsSecondLanguage": false, "motherTongueEntitled": false, "motherTongueParticipates": false, "modernLanguageInSchoolChoice": "DEU", "modernLanguageInLanguageChoice": "FRA", "startDate": "2024-08-01", "endDate": "2025-08-01", "archiveYear": "2024_2025", "archivedAt": "2024-08-01T00:00:00Z", "attendanceMinutesHT": 240, "attendanceMinutesVT": 240, "absenceUnreportedMinutesHT": 45, "absenceUnreportedMinutesVT": 45, "absenceReportedMinutesHT": 30, "absenceReportedMinutesVT": 30, "absencePartialUnreportedMinutesHT": 15, "absencePartialUnreportedMinutesVT": 15, "absencePartialReportedMinutesHT": 10, "absencePartialReportedMinutesVT": 10}
     errorExample:
       requestBody:
         application/json: {"external": {"sourceID": "12345678"}, "studentID": "123e4567-e89b-12d3-a456-426614174000", "schoolID": "123e4567-e89b-12d3-a456-426614174000", "schoolType": "GR", "schoolYear": "1", "hasChildcare": true, "childcareMaxHours": 15, "motherTongue": "SWE", "modernLanguageAlternative": "EN", "swedishAsSecondLanguage": false, "motherTongueEntitled": false, "motherTongueParticipates": false, "modernLanguageInSchoolChoice": "deu", "modernLanguageInLanguageChoice": "fra", "startDate": "2024-08-01", "endDate": "2025-08-01"}
@@ -11034,7 +11034,7 @@ examples:
           limit: 1
           offset: 0
       requestBody:
-        application/json: {"filter": {"equals": {"id": "123e4567-e89b-12d3-a456-426614174000", "meta": {"createdAt": "2024-01-15T10:30:00Z", "createdBy": "123e4567-e89b-12d3-a456-426614174000", "updatedAt": "2024-01-15T10:30:00Z", "updatedBy": "123e4567-e89b-12d3-a456-426614174000"}, "external": {"sourceID": "example", "source": "example"}, "studentID": "123e4567-e89b-12d3-a456-426614174000", "schoolID": "123e4567-e89b-12d3-a456-426614174000", "hasChildcare": true, "childcareMaxHours": 42, "motherTongue": "example", "swedishAsSecondLanguage": true, "motherTongueEntitled": true, "motherTongueParticipates": true, "modernLanguageInSchoolChoice": "example", "modernLanguageInLanguageChoice": "example", "startDate": "2024-01-15", "endDate": "2024-01-15", "archiveYear": "example", "archivedAt": "2024-01-15T10:30:00Z"}, "notEquals": {"id": "123e4567-e89b-12d3-a456-426614174000", "meta": {"createdAt": "2024-01-15T10:30:00Z", "createdBy": "123e4567-e89b-12d3-a456-426614174000", "updatedAt": "2024-01-15T10:30:00Z", "updatedBy": "123e4567-e89b-12d3-a456-426614174000"}, "external": {"sourceID": "example", "source": "example"}, "studentID": "123e4567-e89b-12d3-a456-426614174000", "schoolID": "123e4567-e89b-12d3-a456-426614174000", "hasChildcare": true, "childcareMaxHours": 42, "motherTongue": "example", "swedishAsSecondLanguage": true, "motherTongueEntitled": true, "motherTongueParticipates": true, "modernLanguageInSchoolChoice": "example", "modernLanguageInLanguageChoice": "example", "startDate": "2024-01-15", "endDate": "2024-01-15", "archiveYear": "example", "archivedAt": "2024-01-15T10:30:00Z"}, "greaterThan": {"meta": {"createdAt": "2024-01-15T10:30:00Z", "updatedAt": "2024-01-15T10:30:00Z"}, "childcareMaxHours": 42, "startDate": "2024-01-15", "endDate": "2024-01-15", "archivedAt": "2024-01-15T10:30:00Z"}, "smallerThan": {"meta": {"createdAt": "2024-01-15T10:30:00Z", "updatedAt": "2024-01-15T10:30:00Z"}, "childcareMaxHours": 42, "startDate": "2024-01-15", "endDate": "2024-01-15", "archivedAt": "2024-01-15T10:30:00Z"}, "greaterOrEqual": {"meta": {"createdAt": "2024-01-15T10:30:00Z", "updatedAt": "2024-01-15T10:30:00Z"}, "childcareMaxHours": 42, "startDate": "2024-01-15", "endDate": "2024-01-15", "archivedAt": "2024-01-15T10:30:00Z"}, "smallerOrEqual": {"meta": {"createdAt": "2024-01-15T10:30:00Z", "updatedAt": "2024-01-15T10:30:00Z"}, "childcareMaxHours": 42, "startDate": "2024-01-15", "endDate": "2024-01-15", "archivedAt": "2024-01-15T10:30:00Z"}, "contains": {"id": ["123e4567-e89b-12d3-a456-426614174000"], "meta": {"createdBy": ["123e4567-e89b-12d3-a456-426614174000"], "updatedBy": ["123e4567-e89b-12d3-a456-426614174000"]}, "external": {"sourceID": ["example"], "source": ["example"]}, "studentID": ["123e4567-e89b-12d3-a456-426614174000"], "schoolID": ["123e4567-e89b-12d3-a456-426614174000"], "hasChildcare": [true], "childcareMaxHours": [42], "motherTongue": ["example"], "swedishAsSecondLanguage": [true], "motherTongueEntitled": [true], "motherTongueParticipates": [true], "modernLanguageInSchoolChoice": ["example"], "modernLanguageInLanguageChoice": ["example"], "startDate": ["2024-01-15"], "endDate": ["2024-01-15"], "archiveYear": ["example"]}, "notContains": {"id": ["123e4567-e89b-12d3-a456-426614174000"], "meta": {"createdBy": ["123e4567-e89b-12d3-a456-426614174000"], "updatedBy": ["123e4567-e89b-12d3-a456-426614174000"]}, "external": {"sourceID": ["example"], "source": ["example"]}, "studentID": ["123e4567-e89b-12d3-a456-426614174000"], "schoolID": ["123e4567-e89b-12d3-a456-426614174000"], "hasChildcare": [true], "childcareMaxHours": [42], "motherTongue": ["example"], "swedishAsSecondLanguage": [true], "motherTongueEntitled": [true], "motherTongueParticipates": [true], "modernLanguageInSchoolChoice": ["example"], "modernLanguageInLanguageChoice": ["example"], "startDate": ["2024-01-15"], "endDate": ["2024-01-15"], "archiveYear": ["example"]}, "like": {"external": {"sourceID": "example", "source": "example"}, "motherTongue": "example", "modernLanguageInSchoolChoice": "example", "modernLanguageInLanguageChoice": "example", "archiveYear": "example"}, "notLike": {"external": {"sourceID": "example", "source": "example"}, "motherTongue": "example", "modernLanguageInSchoolChoice": "example", "modernLanguageInLanguageChoice": "example", "archiveYear": "example"}, "null": {"meta": {"createdBy": true, "updatedAt": true, "updatedBy": true}, "external": {"sourceID": true, "source": true}, "schoolYear": true, "childcareMaxHours": true, "motherTongue": true, "modernLanguageAlternative": true, "modernLanguageInSchoolChoice": true, "modernLanguageInLanguageChoice": true, "endDate": true, "archiveYear": true, "archivedAt": true}, "notNull": {"meta": {"createdBy": true, "updatedAt": true, "updatedBy": true}, "external": {"sourceID": true, "source": true}, "schoolYear": true, "childcareMaxHours": true, "motherTongue": true, "modernLanguageAlternative": true, "modernLanguageInSchoolChoice": true, "modernLanguageInLanguageChoice": true, "endDate": true, "archiveYear": true, "archivedAt": true}, "orCondition": true}}
+        application/json: {"filter": {"equals": {"id": "123e4567-e89b-12d3-a456-426614174000", "meta": {"createdAt": "2024-01-15T10:30:00Z", "createdBy": "123e4567-e89b-12d3-a456-426614174000", "updatedAt": "2024-01-15T10:30:00Z", "updatedBy": "123e4567-e89b-12d3-a456-426614174000"}, "external": {"sourceID": "example", "source": "example"}, "studentID": "123e4567-e89b-12d3-a456-426614174000", "schoolID": "123e4567-e89b-12d3-a456-426614174000", "hasChildcare": true, "childcareMaxHours": 42, "motherTongue": "example", "swedishAsSecondLanguage": true, "motherTongueEntitled": true, "motherTongueParticipates": true, "modernLanguageInSchoolChoice": "example", "modernLanguageInLanguageChoice": "example", "startDate": "2024-01-15", "endDate": "2024-01-15", "archiveYear": "example", "archivedAt": "2024-01-15T10:30:00Z", "attendanceMinutesHT": 42, "attendanceMinutesVT": 42, "absenceUnreportedMinutesHT": 42, "absenceUnreportedMinutesVT": 42, "absenceReportedMinutesHT": 42, "absenceReportedMinutesVT": 42, "absencePartialUnreportedMinutesHT": 42, "absencePartialUnreportedMinutesVT": 42, "absencePartialReportedMinutesHT": 42, "absencePartialReportedMinutesVT": 42}, "notEquals": {"id": "123e4567-e89b-12d3-a456-426614174000", "meta": {"createdAt": "2024-01-15T10:30:00Z", "createdBy": "123e4567-e89b-12d3-a456-426614174000", "updatedAt": "2024-01-15T10:30:00Z", "updatedBy": "123e4567-e89b-12d3-a456-426614174000"}, "external": {"sourceID": "example", "source": "example"}, "studentID": "123e4567-e89b-12d3-a456-426614174000", "schoolID": "123e4567-e89b-12d3-a456-426614174000", "hasChildcare": true, "childcareMaxHours": 42, "motherTongue": "example", "swedishAsSecondLanguage": true, "motherTongueEntitled": true, "motherTongueParticipates": true, "modernLanguageInSchoolChoice": "example", "modernLanguageInLanguageChoice": "example", "startDate": "2024-01-15", "endDate": "2024-01-15", "archiveYear": "example", "archivedAt": "2024-01-15T10:30:00Z", "attendanceMinutesHT": 42, "attendanceMinutesVT": 42, "absenceUnreportedMinutesHT": 42, "absenceUnreportedMinutesVT": 42, "absenceReportedMinutesHT": 42, "absenceReportedMinutesVT": 42, "absencePartialUnreportedMinutesHT": 42, "absencePartialUnreportedMinutesVT": 42, "absencePartialReportedMinutesHT": 42, "absencePartialReportedMinutesVT": 42}, "greaterThan": {"meta": {"createdAt": "2024-01-15T10:30:00Z", "updatedAt": "2024-01-15T10:30:00Z"}, "childcareMaxHours": 42, "startDate": "2024-01-15", "endDate": "2024-01-15", "archivedAt": "2024-01-15T10:30:00Z", "attendanceMinutesHT": 42, "attendanceMinutesVT": 42, "absenceUnreportedMinutesHT": 42, "absenceUnreportedMinutesVT": 42, "absenceReportedMinutesHT": 42, "absenceReportedMinutesVT": 42, "absencePartialUnreportedMinutesHT": 42, "absencePartialUnreportedMinutesVT": 42, "absencePartialReportedMinutesHT": 42, "absencePartialReportedMinutesVT": 42}, "smallerThan": {"meta": {"createdAt": "2024-01-15T10:30:00Z", "updatedAt": "2024-01-15T10:30:00Z"}, "childcareMaxHours": 42, "startDate": "2024-01-15", "endDate": "2024-01-15", "archivedAt": "2024-01-15T10:30:00Z", "attendanceMinutesHT": 42, "attendanceMinutesVT": 42, "absenceUnreportedMinutesHT": 42, "absenceUnreportedMinutesVT": 42, "absenceReportedMinutesHT": 42, "absenceReportedMinutesVT": 42, "absencePartialUnreportedMinutesHT": 42, "absencePartialUnreportedMinutesVT": 42, "absencePartialReportedMinutesHT": 42, "absencePartialReportedMinutesVT": 42}, "greaterOrEqual": {"meta": {"createdAt": "2024-01-15T10:30:00Z", "updatedAt": "2024-01-15T10:30:00Z"}, "childcareMaxHours": 42, "startDate": "2024-01-15", "endDate": "2024-01-15", "archivedAt": "2024-01-15T10:30:00Z", "attendanceMinutesHT": 42, "attendanceMinutesVT": 42, "absenceUnreportedMinutesHT": 42, "absenceUnreportedMinutesVT": 42, "absenceReportedMinutesHT": 42, "absenceReportedMinutesVT": 42, "absencePartialUnreportedMinutesHT": 42, "absencePartialUnreportedMinutesVT": 42, "absencePartialReportedMinutesHT": 42, "absencePartialReportedMinutesVT": 42}, "smallerOrEqual": {"meta": {"createdAt": "2024-01-15T10:30:00Z", "updatedAt": "2024-01-15T10:30:00Z"}, "childcareMaxHours": 42, "startDate": "2024-01-15", "endDate": "2024-01-15", "archivedAt": "2024-01-15T10:30:00Z", "attendanceMinutesHT": 42, "attendanceMinutesVT": 42, "absenceUnreportedMinutesHT": 42, "absenceUnreportedMinutesVT": 42, "absenceReportedMinutesHT": 42, "absenceReportedMinutesVT": 42, "absencePartialUnreportedMinutesHT": 42, "absencePartialUnreportedMinutesVT": 42, "absencePartialReportedMinutesHT": 42, "absencePartialReportedMinutesVT": 42}, "contains": {"id": ["123e4567-e89b-12d3-a456-426614174000"], "meta": {"createdBy": ["123e4567-e89b-12d3-a456-426614174000"], "updatedBy": ["123e4567-e89b-12d3-a456-426614174000"]}, "external": {"sourceID": ["example"], "source": ["example"]}, "studentID": ["123e4567-e89b-12d3-a456-426614174000"], "schoolID": ["123e4567-e89b-12d3-a456-426614174000"], "hasChildcare": [true], "childcareMaxHours": [42], "motherTongue": ["example"], "swedishAsSecondLanguage": [true], "motherTongueEntitled": [true], "motherTongueParticipates": [true], "modernLanguageInSchoolChoice": ["example"], "modernLanguageInLanguageChoice": ["example"], "startDate": ["2024-01-15"], "endDate": ["2024-01-15"], "archiveYear": ["example"], "attendanceMinutesHT": [42], "attendanceMinutesVT": [42], "absenceUnreportedMinutesHT": [42], "absenceUnreportedMinutesVT": [42], "absenceReportedMinutesHT": [42], "absenceReportedMinutesVT": [42], "absencePartialUnreportedMinutesHT": [42], "absencePartialUnreportedMinutesVT": [42], "absencePartialReportedMinutesHT": [42], "absencePartialReportedMinutesVT": [42]}, "notContains": {"id": ["123e4567-e89b-12d3-a456-426614174000"], "meta": {"createdBy": ["123e4567-e89b-12d3-a456-426614174000"], "updatedBy": ["123e4567-e89b-12d3-a456-426614174000"]}, "external": {"sourceID": ["example"], "source": ["example"]}, "studentID": ["123e4567-e89b-12d3-a456-426614174000"], "schoolID": ["123e4567-e89b-12d3-a456-426614174000"], "hasChildcare": [true], "childcareMaxHours": [42], "motherTongue": ["example"], "swedishAsSecondLanguage": [true], "motherTongueEntitled": [true], "motherTongueParticipates": [true], "modernLanguageInSchoolChoice": ["example"], "modernLanguageInLanguageChoice": ["example"], "startDate": ["2024-01-15"], "endDate": ["2024-01-15"], "archiveYear": ["example"], "attendanceMinutesHT": [42], "attendanceMinutesVT": [42], "absenceUnreportedMinutesHT": [42], "absenceUnreportedMinutesVT": [42], "absenceReportedMinutesHT": [42], "absenceReportedMinutesVT": [42], "absencePartialUnreportedMinutesHT": [42], "absencePartialUnreportedMinutesVT": [42], "absencePartialReportedMinutesHT": [42], "absencePartialReportedMinutesVT": [42]}, "like": {"external": {"sourceID": "example", "source": "example"}, "motherTongue": "example", "modernLanguageInSchoolChoice": "example", "modernLanguageInLanguageChoice": "example", "archiveYear": "example"}, "notLike": {"external": {"sourceID": "example", "source": "example"}, "motherTongue": "example", "modernLanguageInSchoolChoice": "example", "modernLanguageInLanguageChoice": "example", "archiveYear": "example"}, "null": {"meta": {"createdBy": true, "updatedAt": true, "updatedBy": true}, "external": {"sourceID": true, "source": true}, "schoolYear": true, "childcareMaxHours": true, "motherTongue": true, "modernLanguageAlternative": true, "modernLanguageInSchoolChoice": true, "modernLanguageInLanguageChoice": true, "endDate": true, "archiveYear": true, "archivedAt": true, "attendanceMinutesHT": true, "attendanceMinutesVT": true, "absenceUnreportedMinutesHT": true, "absenceUnreportedMinutesVT": true, "absenceReportedMinutesHT": true, "absenceReportedMinutesVT": true, "absencePartialUnreportedMinutesHT": true, "absencePartialUnreportedMinutesVT": true, "absencePartialReportedMinutesHT": true, "absencePartialReportedMinutesVT": true}, "notNull": {"meta": {"createdBy": true, "updatedAt": true, "updatedBy": true}, "external": {"sourceID": true, "source": true}, "schoolYear": true, "childcareMaxHours": true, "motherTongue": true, "modernLanguageAlternative": true, "modernLanguageInSchoolChoice": true, "modernLanguageInLanguageChoice": true, "endDate": true, "archiveYear": true, "archivedAt": true, "attendanceMinutesHT": true, "attendanceMinutesVT": true, "absenceUnreportedMinutesHT": true, "absenceUnreportedMinutesVT": true, "absenceReportedMinutesHT": true, "absenceReportedMinutesVT": true, "absencePartialUnreportedMinutesHT": true, "absencePartialUnreportedMinutesVT": true, "absencePartialReportedMinutesHT": true, "absencePartialReportedMinutesVT": true}, "orCondition": true}}
       responses:
         "200":
           application/json: {"data": [{"id": "123e4567-e89b-12d3-a456-426614174000", "meta": {"createdAt": "2024-01-15T10:30:00Z", "createdBy": "987fcdeb-51a2-43d1-b567-123456789abc", "updatedAt": "2024-01-15T14:45:00Z", "updatedBy": "987fcdeb-51a2-43d1-b567-123456789abc"}, "external": {"sourceID": "12345678", "source": "ExternalIntegrationAPI"}, "studentID": "123e4567-e89b-12d3-a456-426614174000", "schoolID": "123e4567-e89b-12d3-a456-426614174000", "schoolType": "GR", "schoolYear": "1", "hasChildcare": true, "motherTongue": "SWE", "swedishAsSecondLanguage": false, "motherTongueEntitled": false, "motherTongueParticipates": false, "startDate": "2024-08-01", "endDate": "2025-08-01", "archiveYear": "2024_2025", "archivedAt": "2024-08-01T00:00:00Z"}], "pagination": {"offset": 0, "limit": 1, "total": 100}}
@@ -11060,17 +11060,17 @@ examples:
           limit: 1
           offset: 0
       requestBody:
-        application/json: {"filter": {"equals": {"id": "123e4567-e89b-12d3-a456-426614174000", "meta": {"createdAt": "2024-01-15T10:30:00Z", "createdBy": "123e4567-e89b-12d3-a456-426614174000", "updatedAt": "2024-01-15T10:30:00Z", "updatedBy": "123e4567-e89b-12d3-a456-426614174000"}, "external": {"sourceID": "example", "source": "example"}, "studentID": "123e4567-e89b-12d3-a456-426614174000", "schoolID": "123e4567-e89b-12d3-a456-426614174000", "hasChildcare": true, "childcareMaxHours": 42, "motherTongue": "example", "swedishAsSecondLanguage": true, "motherTongueEntitled": true, "motherTongueParticipates": true, "modernLanguageInSchoolChoice": "example", "modernLanguageInLanguageChoice": "example", "startDate": "2024-01-15", "endDate": "2024-01-15", "archiveYear": "example", "archivedAt": "2024-01-15T10:30:00Z"}, "notEquals": {"id": "123e4567-e89b-12d3-a456-426614174000", "meta": {"createdAt": "2024-01-15T10:30:00Z", "createdBy": "123e4567-e89b-12d3-a456-426614174000", "updatedAt": "2024-01-15T10:30:00Z", "updatedBy": "123e4567-e89b-12d3-a456-426614174000"}, "external": {"sourceID": "example", "source": "example"}, "studentID": "123e4567-e89b-12d3-a456-426614174000", "schoolID": "123e4567-e89b-12d3-a456-426614174000", "hasChildcare": true, "childcareMaxHours": 42, "motherTongue": "example", "swedishAsSecondLanguage": true, "motherTongueEntitled": true, "motherTongueParticipates": true, "modernLanguageInSchoolChoice": "example", "modernLanguageInLanguageChoice": "example", "startDate": "2024-01-15", "endDate": "2024-01-15", "archiveYear": "example", "archivedAt": "2024-01-15T10:30:00Z"}, "greaterThan": {"meta": {"createdAt": "2024-01-15T10:30:00Z", "updatedAt": "2024-01-15T10:30:00Z"}, "childcareMaxHours": 42, "startDate": "2024-01-15", "endDate": "2024-01-15", "archivedAt": "2024-01-15T10:30:00Z"}, "smallerThan": {"meta": {"createdAt": "2024-01-15T10:30:00Z", "updatedAt": "2024-01-15T10:30:00Z"}, "childcareMaxHours": 42, "startDate": "2024-01-15", "endDate": "2024-01-15", "archivedAt": "2024-01-15T10:30:00Z"}, "greaterOrEqual": {"meta": {"createdAt": "2024-01-15T10:30:00Z", "updatedAt": "2024-01-15T10:30:00Z"}, "childcareMaxHours": 42, "startDate": "2024-01-15", "endDate": "2024-01-15", "archivedAt": "2024-01-15T10:30:00Z"}, "smallerOrEqual": {"meta": {"createdAt": "2024-01-15T10:30:00Z", "updatedAt": "2024-01-15T10:30:00Z"}, "childcareMaxHours": 42, "startDate": "2024-01-15", "endDate": "2024-01-15", "archivedAt": "2024-01-15T10:30:00Z"}, "contains": {"id": ["123e4567-e89b-12d3-a456-426614174000"], "meta": {"createdBy": ["123e4567-e89b-12d3-a456-426614174000"], "updatedBy": ["123e4567-e89b-12d3-a456-426614174000"]}, "external": {"sourceID": ["example"], "source": ["example"]}, "studentID": ["123e4567-e89b-12d3-a456-426614174000"], "schoolID": ["123e4567-e89b-12d3-a456-426614174000"], "hasChildcare": [true], "childcareMaxHours": [42], "motherTongue": ["example"], "swedishAsSecondLanguage": [true], "motherTongueEntitled": [true], "motherTongueParticipates": [true], "modernLanguageInSchoolChoice": ["example"], "modernLanguageInLanguageChoice": ["example"], "startDate": ["2024-01-15"], "endDate": ["2024-01-15"], "archiveYear": ["example"]}, "notContains": {"id": ["123e4567-e89b-12d3-a456-426614174000"], "meta": {"createdBy": ["123e4567-e89b-12d3-a456-426614174000"], "updatedBy": ["123e4567-e89b-12d3-a456-426614174000"]}, "external": {"sourceID": ["example"], "source": ["example"]}, "studentID": ["123e4567-e89b-12d3-a456-426614174000"], "schoolID": ["123e4567-e89b-12d3-a456-426614174000"], "hasChildcare": [true], "childcareMaxHours": [42], "motherTongue": ["example"], "swedishAsSecondLanguage": [true], "motherTongueEntitled": [true], "motherTongueParticipates": [true], "modernLanguageInSchoolChoice": ["example"], "modernLanguageInLanguageChoice": ["example"], "startDate": ["2024-01-15"], "endDate": ["2024-01-15"], "archiveYear": ["example"]}, "like": {"external": {"sourceID": "example", "source": "example"}, "motherTongue": "example", "modernLanguageInSchoolChoice": "example", "modernLanguageInLanguageChoice": "example", "archiveYear": "example"}, "notLike": {"external": {"sourceID": "example", "source": "example"}, "motherTongue": "example", "modernLanguageInSchoolChoice": "example", "modernLanguageInLanguageChoice": "example", "archiveYear": "example"}, "null": {"meta": {"createdBy": true, "updatedAt": true, "updatedBy": true}, "external": {"sourceID": true, "source": true}, "schoolYear": true, "childcareMaxHours": true, "motherTongue": true, "modernLanguageAlternative": true, "modernLanguageInSchoolChoice": true, "modernLanguageInLanguageChoice": true, "endDate": true, "archiveYear": true, "archivedAt": true}, "notNull": {"meta": {"createdBy": true, "updatedAt": true, "updatedBy": true}, "external": {"sourceID": true, "source": true}, "schoolYear": true, "childcareMaxHours": true, "motherTongue": true, "modernLanguageAlternative": true, "modernLanguageInSchoolChoice": true, "modernLanguageInLanguageChoice": true, "endDate": true, "archiveYear": true, "archivedAt": true}, "orCondition": true}}
+        application/json: {"filter": {"equals": {"id": "123e4567-e89b-12d3-a456-426614174000", "meta": {"createdAt": "2024-01-15T10:30:00Z", "createdBy": "123e4567-e89b-12d3-a456-426614174000", "updatedAt": "2024-01-15T10:30:00Z", "updatedBy": "123e4567-e89b-12d3-a456-426614174000"}, "external": {"sourceID": "example", "source": "example"}, "studentID": "123e4567-e89b-12d3-a456-426614174000", "schoolID": "123e4567-e89b-12d3-a456-426614174000", "hasChildcare": true, "childcareMaxHours": 42, "motherTongue": "example", "swedishAsSecondLanguage": true, "motherTongueEntitled": true, "motherTongueParticipates": true, "modernLanguageInSchoolChoice": "example", "modernLanguageInLanguageChoice": "example", "startDate": "2024-01-15", "endDate": "2024-01-15", "archiveYear": "example", "archivedAt": "2024-01-15T10:30:00Z", "attendanceMinutesHT": 42, "attendanceMinutesVT": 42, "absenceUnreportedMinutesHT": 42, "absenceUnreportedMinutesVT": 42, "absenceReportedMinutesHT": 42, "absenceReportedMinutesVT": 42, "absencePartialUnreportedMinutesHT": 42, "absencePartialUnreportedMinutesVT": 42, "absencePartialReportedMinutesHT": 42, "absencePartialReportedMinutesVT": 42}, "notEquals": {"id": "123e4567-e89b-12d3-a456-426614174000", "meta": {"createdAt": "2024-01-15T10:30:00Z", "createdBy": "123e4567-e89b-12d3-a456-426614174000", "updatedAt": "2024-01-15T10:30:00Z", "updatedBy": "123e4567-e89b-12d3-a456-426614174000"}, "external": {"sourceID": "example", "source": "example"}, "studentID": "123e4567-e89b-12d3-a456-426614174000", "schoolID": "123e4567-e89b-12d3-a456-426614174000", "hasChildcare": true, "childcareMaxHours": 42, "motherTongue": "example", "swedishAsSecondLanguage": true, "motherTongueEntitled": true, "motherTongueParticipates": true, "modernLanguageInSchoolChoice": "example", "modernLanguageInLanguageChoice": "example", "startDate": "2024-01-15", "endDate": "2024-01-15", "archiveYear": "example", "archivedAt": "2024-01-15T10:30:00Z", "attendanceMinutesHT": 42, "attendanceMinutesVT": 42, "absenceUnreportedMinutesHT": 42, "absenceUnreportedMinutesVT": 42, "absenceReportedMinutesHT": 42, "absenceReportedMinutesVT": 42, "absencePartialUnreportedMinutesHT": 42, "absencePartialUnreportedMinutesVT": 42, "absencePartialReportedMinutesHT": 42, "absencePartialReportedMinutesVT": 42}, "greaterThan": {"meta": {"createdAt": "2024-01-15T10:30:00Z", "updatedAt": "2024-01-15T10:30:00Z"}, "childcareMaxHours": 42, "startDate": "2024-01-15", "endDate": "2024-01-15", "archivedAt": "2024-01-15T10:30:00Z", "attendanceMinutesHT": 42, "attendanceMinutesVT": 42, "absenceUnreportedMinutesHT": 42, "absenceUnreportedMinutesVT": 42, "absenceReportedMinutesHT": 42, "absenceReportedMinutesVT": 42, "absencePartialUnreportedMinutesHT": 42, "absencePartialUnreportedMinutesVT": 42, "absencePartialReportedMinutesHT": 42, "absencePartialReportedMinutesVT": 42}, "smallerThan": {"meta": {"createdAt": "2024-01-15T10:30:00Z", "updatedAt": "2024-01-15T10:30:00Z"}, "childcareMaxHours": 42, "startDate": "2024-01-15", "endDate": "2024-01-15", "archivedAt": "2024-01-15T10:30:00Z", "attendanceMinutesHT": 42, "attendanceMinutesVT": 42, "absenceUnreportedMinutesHT": 42, "absenceUnreportedMinutesVT": 42, "absenceReportedMinutesHT": 42, "absenceReportedMinutesVT": 42, "absencePartialUnreportedMinutesHT": 42, "absencePartialUnreportedMinutesVT": 42, "absencePartialReportedMinutesHT": 42, "absencePartialReportedMinutesVT": 42}, "greaterOrEqual": {"meta": {"createdAt": "2024-01-15T10:30:00Z", "updatedAt": "2024-01-15T10:30:00Z"}, "childcareMaxHours": 42, "startDate": "2024-01-15", "endDate": "2024-01-15", "archivedAt": "2024-01-15T10:30:00Z", "attendanceMinutesHT": 42, "attendanceMinutesVT": 42, "absenceUnreportedMinutesHT": 42, "absenceUnreportedMinutesVT": 42, "absenceReportedMinutesHT": 42, "absenceReportedMinutesVT": 42, "absencePartialUnreportedMinutesHT": 42, "absencePartialUnreportedMinutesVT": 42, "absencePartialReportedMinutesHT": 42, "absencePartialReportedMinutesVT": 42}, "smallerOrEqual": {"meta": {"createdAt": "2024-01-15T10:30:00Z", "updatedAt": "2024-01-15T10:30:00Z"}, "childcareMaxHours": 42, "startDate": "2024-01-15", "endDate": "2024-01-15", "archivedAt": "2024-01-15T10:30:00Z", "attendanceMinutesHT": 42, "attendanceMinutesVT": 42, "absenceUnreportedMinutesHT": 42, "absenceUnreportedMinutesVT": 42, "absenceReportedMinutesHT": 42, "absenceReportedMinutesVT": 42, "absencePartialUnreportedMinutesHT": 42, "absencePartialUnreportedMinutesVT": 42, "absencePartialReportedMinutesHT": 42, "absencePartialReportedMinutesVT": 42}, "contains": {"id": ["123e4567-e89b-12d3-a456-426614174000"], "meta": {"createdBy": ["123e4567-e89b-12d3-a456-426614174000"], "updatedBy": ["123e4567-e89b-12d3-a456-426614174000"]}, "external": {"sourceID": ["example"], "source": ["example"]}, "studentID": ["123e4567-e89b-12d3-a456-426614174000"], "schoolID": ["123e4567-e89b-12d3-a456-426614174000"], "hasChildcare": [true], "childcareMaxHours": [42], "motherTongue": ["example"], "swedishAsSecondLanguage": [true], "motherTongueEntitled": [true], "motherTongueParticipates": [true], "modernLanguageInSchoolChoice": ["example"], "modernLanguageInLanguageChoice": ["example"], "startDate": ["2024-01-15"], "endDate": ["2024-01-15"], "archiveYear": ["example"], "attendanceMinutesHT": [42], "attendanceMinutesVT": [42], "absenceUnreportedMinutesHT": [42], "absenceUnreportedMinutesVT": [42], "absenceReportedMinutesHT": [42], "absenceReportedMinutesVT": [42], "absencePartialUnreportedMinutesHT": [42], "absencePartialUnreportedMinutesVT": [42], "absencePartialReportedMinutesHT": [42], "absencePartialReportedMinutesVT": [42]}, "notContains": {"id": ["123e4567-e89b-12d3-a456-426614174000"], "meta": {"createdBy": ["123e4567-e89b-12d3-a456-426614174000"], "updatedBy": ["123e4567-e89b-12d3-a456-426614174000"]}, "external": {"sourceID": ["example"], "source": ["example"]}, "studentID": ["123e4567-e89b-12d3-a456-426614174000"], "schoolID": ["123e4567-e89b-12d3-a456-426614174000"], "hasChildcare": [true], "childcareMaxHours": [42], "motherTongue": ["example"], "swedishAsSecondLanguage": [true], "motherTongueEntitled": [true], "motherTongueParticipates": [true], "modernLanguageInSchoolChoice": ["example"], "modernLanguageInLanguageChoice": ["example"], "startDate": ["2024-01-15"], "endDate": ["2024-01-15"], "archiveYear": ["example"], "attendanceMinutesHT": [42], "attendanceMinutesVT": [42], "absenceUnreportedMinutesHT": [42], "absenceUnreportedMinutesVT": [42], "absenceReportedMinutesHT": [42], "absenceReportedMinutesVT": [42], "absencePartialUnreportedMinutesHT": [42], "absencePartialUnreportedMinutesVT": [42], "absencePartialReportedMinutesHT": [42], "absencePartialReportedMinutesVT": [42]}, "like": {"external": {"sourceID": "example", "source": "example"}, "motherTongue": "example", "modernLanguageInSchoolChoice": "example", "modernLanguageInLanguageChoice": "example", "archiveYear": "example"}, "notLike": {"external": {"sourceID": "example", "source": "example"}, "motherTongue": "example", "modernLanguageInSchoolChoice": "example", "modernLanguageInLanguageChoice": "example", "archiveYear": "example"}, "null": {"meta": {"createdBy": true, "updatedAt": true, "updatedBy": true}, "external": {"sourceID": true, "source": true}, "schoolYear": true, "childcareMaxHours": true, "motherTongue": true, "modernLanguageAlternative": true, "modernLanguageInSchoolChoice": true, "modernLanguageInLanguageChoice": true, "endDate": true, "archiveYear": true, "archivedAt": true, "attendanceMinutesHT": true, "attendanceMinutesVT": true, "absenceUnreportedMinutesHT": true, "absenceUnreportedMinutesVT": true, "absenceReportedMinutesHT": true, "absenceReportedMinutesVT": true, "absencePartialUnreportedMinutesHT": true, "absencePartialUnreportedMinutesVT": true, "absencePartialReportedMinutesHT": true, "absencePartialReportedMinutesVT": true}, "notNull": {"meta": {"createdBy": true, "updatedAt": true, "updatedBy": true}, "external": {"sourceID": true, "source": true}, "schoolYear": true, "childcareMaxHours": true, "motherTongue": true, "modernLanguageAlternative": true, "modernLanguageInSchoolChoice": true, "modernLanguageInLanguageChoice": true, "endDate": true, "archiveYear": true, "archivedAt": true, "attendanceMinutesHT": true, "attendanceMinutesVT": true, "absenceUnreportedMinutesHT": true, "absenceUnreportedMinutesVT": true, "absenceReportedMinutesHT": true, "absenceReportedMinutesVT": true, "absencePartialUnreportedMinutesHT": true, "absencePartialUnreportedMinutesVT": true, "absencePartialReportedMinutesHT": true, "absencePartialReportedMinutesVT": true}, "orCondition": true}}
       responses:
         "200":
-          application/json: {"data": [{"id": "123e4567-e89b-12d3-a456-426614174000", "meta": {"createdAt": "2024-01-15T10:30:00Z", "createdBy": "987fcdeb-51a2-43d1-b567-123456789abc", "updatedAt": "2024-01-15T14:45:00Z", "updatedBy": "987fcdeb-51a2-43d1-b567-123456789abc"}, "external": {"sourceID": "12345678", "source": "ExternalIntegrationAPI"}, "studentID": "123e4567-e89b-12d3-a456-426614174000", "schoolID": "123e4567-e89b-12d3-a456-426614174000", "schoolType": "GR", "schoolYear": "1", "hasChildcare": true, "childcareMaxHours": 15, "motherTongue": "ARA", "modernLanguageAlternative": "EN", "swedishAsSecondLanguage": false, "motherTongueEntitled": false, "motherTongueParticipates": false, "modernLanguageInSchoolChoice": "DEU", "modernLanguageInLanguageChoice": "FRA", "startDate": "2024-08-01", "endDate": "2025-08-01", "archiveYear": "2024_2025", "archivedAt": "2024-08-01T00:00:00Z"}], "pagination": {"offset": 0, "limit": 1, "total": 100}}
+          application/json: {"data": [{"id": "123e4567-e89b-12d3-a456-426614174000", "meta": {"createdAt": "2024-01-15T10:30:00Z", "createdBy": "987fcdeb-51a2-43d1-b567-123456789abc", "updatedAt": "2024-01-15T14:45:00Z", "updatedBy": "987fcdeb-51a2-43d1-b567-123456789abc"}, "external": {"sourceID": "12345678", "source": "ExternalIntegrationAPI"}, "studentID": "123e4567-e89b-12d3-a456-426614174000", "schoolID": "123e4567-e89b-12d3-a456-426614174000", "schoolType": "GR", "schoolYear": "1", "hasChildcare": true, "childcareMaxHours": 15, "motherTongue": "ARA", "modernLanguageAlternative": "EN", "swedishAsSecondLanguage": false, "motherTongueEntitled": false, "motherTongueParticipates": false, "modernLanguageInSchoolChoice": "DEU", "modernLanguageInLanguageChoice": "FRA", "startDate": "2024-08-01", "endDate": "2025-08-01", "archiveYear": "2024_2025", "archivedAt": "2024-08-01T00:00:00Z", "attendanceMinutesHT": 240, "attendanceMinutesVT": 240, "absenceUnreportedMinutesHT": 45, "absenceUnreportedMinutesVT": 45, "absenceReportedMinutesHT": 30, "absenceReportedMinutesVT": 30, "absencePartialUnreportedMinutesHT": 15, "absencePartialUnreportedMinutesVT": 15, "absencePartialReportedMinutesHT": 10, "absencePartialReportedMinutesVT": 10}], "pagination": {"offset": 0, "limit": 1, "total": 100}}
     errorExample:
       parameters:
         query:
           limit: 1
           offset: 0
       requestBody:
-        application/json: {"filter": {"equals": {"id": "123e4567-e89b-12d3-a456-426614174000", "meta": {"createdAt": "2024-01-15T10:30:00Z", "createdBy": "123e4567-e89b-12d3-a456-426614174000", "updatedAt": "2024-01-15T10:30:00Z", "updatedBy": "123e4567-e89b-12d3-a456-426614174000"}, "external": {"sourceID": "example", "source": "example"}, "studentID": "123e4567-e89b-12d3-a456-426614174000", "schoolID": "123e4567-e89b-12d3-a456-426614174000", "hasChildcare": true, "childcareMaxHours": 42, "motherTongue": "example", "swedishAsSecondLanguage": true, "motherTongueEntitled": true, "motherTongueParticipates": true, "modernLanguageInSchoolChoice": "example", "modernLanguageInLanguageChoice": "example", "startDate": "2024-01-15", "endDate": "2024-01-15", "archiveYear": "example", "archivedAt": "2024-01-15T10:30:00Z"}, "notEquals": {"id": "123e4567-e89b-12d3-a456-426614174000", "meta": {"createdAt": "2024-01-15T10:30:00Z", "createdBy": "123e4567-e89b-12d3-a456-426614174000", "updatedAt": "2024-01-15T10:30:00Z", "updatedBy": "123e4567-e89b-12d3-a456-426614174000"}, "external": {"sourceID": "example", "source": "example"}, "studentID": "123e4567-e89b-12d3-a456-426614174000", "schoolID": "123e4567-e89b-12d3-a456-426614174000", "hasChildcare": true, "childcareMaxHours": 42, "motherTongue": "example", "swedishAsSecondLanguage": true, "motherTongueEntitled": true, "motherTongueParticipates": true, "modernLanguageInSchoolChoice": "example", "modernLanguageInLanguageChoice": "example", "startDate": "2024-01-15", "endDate": "2024-01-15", "archiveYear": "example", "archivedAt": "2024-01-15T10:30:00Z"}, "greaterThan": {"meta": {"createdAt": "2024-01-15T10:30:00Z", "updatedAt": "2024-01-15T10:30:00Z"}, "childcareMaxHours": 42, "startDate": "2024-01-15", "endDate": "2024-01-15", "archivedAt": "2024-01-15T10:30:00Z"}, "smallerThan": {"meta": {"createdAt": "2024-01-15T10:30:00Z", "updatedAt": "2024-01-15T10:30:00Z"}, "childcareMaxHours": 42, "startDate": "2024-01-15", "endDate": "2024-01-15", "archivedAt": "2024-01-15T10:30:00Z"}, "greaterOrEqual": {"meta": {"createdAt": "2024-01-15T10:30:00Z", "updatedAt": "2024-01-15T10:30:00Z"}, "childcareMaxHours": 42, "startDate": "2024-01-15", "endDate": "2024-01-15", "archivedAt": "2024-01-15T10:30:00Z"}, "smallerOrEqual": {"meta": {"createdAt": "2024-01-15T10:30:00Z", "updatedAt": "2024-01-15T10:30:00Z"}, "childcareMaxHours": 42, "startDate": "2024-01-15", "endDate": "2024-01-15", "archivedAt": "2024-01-15T10:30:00Z"}, "contains": {"id": ["123e4567-e89b-12d3-a456-426614174000"], "meta": {"createdBy": ["123e4567-e89b-12d3-a456-426614174000"], "updatedBy": ["123e4567-e89b-12d3-a456-426614174000"]}, "external": {"sourceID": ["example"], "source": ["example"]}, "studentID": ["123e4567-e89b-12d3-a456-426614174000"], "schoolID": ["123e4567-e89b-12d3-a456-426614174000"], "hasChildcare": [true], "childcareMaxHours": [42], "motherTongue": ["example"], "swedishAsSecondLanguage": [true], "motherTongueEntitled": [true], "motherTongueParticipates": [true], "modernLanguageInSchoolChoice": ["example"], "modernLanguageInLanguageChoice": ["example"], "startDate": ["2024-01-15"], "endDate": ["2024-01-15"], "archiveYear": ["example"]}, "notContains": {"id": ["123e4567-e89b-12d3-a456-426614174000"], "meta": {"createdBy": ["123e4567-e89b-12d3-a456-426614174000"], "updatedBy": ["123e4567-e89b-12d3-a456-426614174000"]}, "external": {"sourceID": ["example"], "source": ["example"]}, "studentID": ["123e4567-e89b-12d3-a456-426614174000"], "schoolID": ["123e4567-e89b-12d3-a456-426614174000"], "hasChildcare": [true], "childcareMaxHours": [42], "motherTongue": ["example"], "swedishAsSecondLanguage": [true], "motherTongueEntitled": [true], "motherTongueParticipates": [true], "modernLanguageInSchoolChoice": ["example"], "modernLanguageInLanguageChoice": ["example"], "startDate": ["2024-01-15"], "endDate": ["2024-01-15"], "archiveYear": ["example"]}, "like": {"external": {"sourceID": "example", "source": "example"}, "motherTongue": "example", "modernLanguageInSchoolChoice": "example", "modernLanguageInLanguageChoice": "example", "archiveYear": "example"}, "notLike": {"external": {"sourceID": "example", "source": "example"}, "motherTongue": "example", "modernLanguageInSchoolChoice": "example", "modernLanguageInLanguageChoice": "example", "archiveYear": "example"}, "null": {"meta": {"createdBy": true, "updatedAt": true, "updatedBy": true}, "external": {"sourceID": true, "source": true}, "schoolYear": true, "childcareMaxHours": true, "motherTongue": true, "modernLanguageAlternative": true, "modernLanguageInSchoolChoice": true, "modernLanguageInLanguageChoice": true, "endDate": true, "archiveYear": true, "archivedAt": true}, "notNull": {"meta": {"createdBy": true, "updatedAt": true, "updatedBy": true}, "external": {"sourceID": true, "source": true}, "schoolYear": true, "childcareMaxHours": true, "motherTongue": true, "modernLanguageAlternative": true, "modernLanguageInSchoolChoice": true, "modernLanguageInLanguageChoice": true, "endDate": true, "archiveYear": true, "archivedAt": true}, "orCondition": true}}
+        application/json: {"filter": {"equals": {"id": "123e4567-e89b-12d3-a456-426614174000", "meta": {"createdAt": "2024-01-15T10:30:00Z", "createdBy": "123e4567-e89b-12d3-a456-426614174000", "updatedAt": "2024-01-15T10:30:00Z", "updatedBy": "123e4567-e89b-12d3-a456-426614174000"}, "external": {"sourceID": "example", "source": "example"}, "studentID": "123e4567-e89b-12d3-a456-426614174000", "schoolID": "123e4567-e89b-12d3-a456-426614174000", "hasChildcare": true, "childcareMaxHours": 42, "motherTongue": "example", "swedishAsSecondLanguage": true, "motherTongueEntitled": true, "motherTongueParticipates": true, "modernLanguageInSchoolChoice": "example", "modernLanguageInLanguageChoice": "example", "startDate": "2024-01-15", "endDate": "2024-01-15", "archiveYear": "example", "archivedAt": "2024-01-15T10:30:00Z", "attendanceMinutesHT": 42, "attendanceMinutesVT": 42, "absenceUnreportedMinutesHT": 42, "absenceUnreportedMinutesVT": 42, "absenceReportedMinutesHT": 42, "absenceReportedMinutesVT": 42, "absencePartialUnreportedMinutesHT": 42, "absencePartialUnreportedMinutesVT": 42, "absencePartialReportedMinutesHT": 42, "absencePartialReportedMinutesVT": 42}, "notEquals": {"id": "123e4567-e89b-12d3-a456-426614174000", "meta": {"createdAt": "2024-01-15T10:30:00Z", "createdBy": "123e4567-e89b-12d3-a456-426614174000", "updatedAt": "2024-01-15T10:30:00Z", "updatedBy": "123e4567-e89b-12d3-a456-426614174000"}, "external": {"sourceID": "example", "source": "example"}, "studentID": "123e4567-e89b-12d3-a456-426614174000", "schoolID": "123e4567-e89b-12d3-a456-426614174000", "hasChildcare": true, "childcareMaxHours": 42, "motherTongue": "example", "swedishAsSecondLanguage": true, "motherTongueEntitled": true, "motherTongueParticipates": true, "modernLanguageInSchoolChoice": "example", "modernLanguageInLanguageChoice": "example", "startDate": "2024-01-15", "endDate": "2024-01-15", "archiveYear": "example", "archivedAt": "2024-01-15T10:30:00Z", "attendanceMinutesHT": 42, "attendanceMinutesVT": 42, "absenceUnreportedMinutesHT": 42, "absenceUnreportedMinutesVT": 42, "absenceReportedMinutesHT": 42, "absenceReportedMinutesVT": 42, "absencePartialUnreportedMinutesHT": 42, "absencePartialUnreportedMinutesVT": 42, "absencePartialReportedMinutesHT": 42, "absencePartialReportedMinutesVT": 42}, "greaterThan": {"meta": {"createdAt": "2024-01-15T10:30:00Z", "updatedAt": "2024-01-15T10:30:00Z"}, "childcareMaxHours": 42, "startDate": "2024-01-15", "endDate": "2024-01-15", "archivedAt": "2024-01-15T10:30:00Z", "attendanceMinutesHT": 42, "attendanceMinutesVT": 42, "absenceUnreportedMinutesHT": 42, "absenceUnreportedMinutesVT": 42, "absenceReportedMinutesHT": 42, "absenceReportedMinutesVT": 42, "absencePartialUnreportedMinutesHT": 42, "absencePartialUnreportedMinutesVT": 42, "absencePartialReportedMinutesHT": 42, "absencePartialReportedMinutesVT": 42}, "smallerThan": {"meta": {"createdAt": "2024-01-15T10:30:00Z", "updatedAt": "2024-01-15T10:30:00Z"}, "childcareMaxHours": 42, "startDate": "2024-01-15", "endDate": "2024-01-15", "archivedAt": "2024-01-15T10:30:00Z", "attendanceMinutesHT": 42, "attendanceMinutesVT": 42, "absenceUnreportedMinutesHT": 42, "absenceUnreportedMinutesVT": 42, "absenceReportedMinutesHT": 42, "absenceReportedMinutesVT": 42, "absencePartialUnreportedMinutesHT": 42, "absencePartialUnreportedMinutesVT": 42, "absencePartialReportedMinutesHT": 42, "absencePartialReportedMinutesVT": 42}, "greaterOrEqual": {"meta": {"createdAt": "2024-01-15T10:30:00Z", "updatedAt": "2024-01-15T10:30:00Z"}, "childcareMaxHours": 42, "startDate": "2024-01-15", "endDate": "2024-01-15", "archivedAt": "2024-01-15T10:30:00Z", "attendanceMinutesHT": 42, "attendanceMinutesVT": 42, "absenceUnreportedMinutesHT": 42, "absenceUnreportedMinutesVT": 42, "absenceReportedMinutesHT": 42, "absenceReportedMinutesVT": 42, "absencePartialUnreportedMinutesHT": 42, "absencePartialUnreportedMinutesVT": 42, "absencePartialReportedMinutesHT": 42, "absencePartialReportedMinutesVT": 42}, "smallerOrEqual": {"meta": {"createdAt": "2024-01-15T10:30:00Z", "updatedAt": "2024-01-15T10:30:00Z"}, "childcareMaxHours": 42, "startDate": "2024-01-15", "endDate": "2024-01-15", "archivedAt": "2024-01-15T10:30:00Z", "attendanceMinutesHT": 42, "attendanceMinutesVT": 42, "absenceUnreportedMinutesHT": 42, "absenceUnreportedMinutesVT": 42, "absenceReportedMinutesHT": 42, "absenceReportedMinutesVT": 42, "absencePartialUnreportedMinutesHT": 42, "absencePartialUnreportedMinutesVT": 42, "absencePartialReportedMinutesHT": 42, "absencePartialReportedMinutesVT": 42}, "contains": {"id": ["123e4567-e89b-12d3-a456-426614174000"], "meta": {"createdBy": ["123e4567-e89b-12d3-a456-426614174000"], "updatedBy": ["123e4567-e89b-12d3-a456-426614174000"]}, "external": {"sourceID": ["example"], "source": ["example"]}, "studentID": ["123e4567-e89b-12d3-a456-426614174000"], "schoolID": ["123e4567-e89b-12d3-a456-426614174000"], "hasChildcare": [true], "childcareMaxHours": [42], "motherTongue": ["example"], "swedishAsSecondLanguage": [true], "motherTongueEntitled": [true], "motherTongueParticipates": [true], "modernLanguageInSchoolChoice": ["example"], "modernLanguageInLanguageChoice": ["example"], "startDate": ["2024-01-15"], "endDate": ["2024-01-15"], "archiveYear": ["example"], "attendanceMinutesHT": [42], "attendanceMinutesVT": [42], "absenceUnreportedMinutesHT": [42], "absenceUnreportedMinutesVT": [42], "absenceReportedMinutesHT": [42], "absenceReportedMinutesVT": [42], "absencePartialUnreportedMinutesHT": [42], "absencePartialUnreportedMinutesVT": [42], "absencePartialReportedMinutesHT": [42], "absencePartialReportedMinutesVT": [42]}, "notContains": {"id": ["123e4567-e89b-12d3-a456-426614174000"], "meta": {"createdBy": ["123e4567-e89b-12d3-a456-426614174000"], "updatedBy": ["123e4567-e89b-12d3-a456-426614174000"]}, "external": {"sourceID": ["example"], "source": ["example"]}, "studentID": ["123e4567-e89b-12d3-a456-426614174000"], "schoolID": ["123e4567-e89b-12d3-a456-426614174000"], "hasChildcare": [true], "childcareMaxHours": [42], "motherTongue": ["example"], "swedishAsSecondLanguage": [true], "motherTongueEntitled": [true], "motherTongueParticipates": [true], "modernLanguageInSchoolChoice": ["example"], "modernLanguageInLanguageChoice": ["example"], "startDate": ["2024-01-15"], "endDate": ["2024-01-15"], "archiveYear": ["example"], "attendanceMinutesHT": [42], "attendanceMinutesVT": [42], "absenceUnreportedMinutesHT": [42], "absenceUnreportedMinutesVT": [42], "absenceReportedMinutesHT": [42], "absenceReportedMinutesVT": [42], "absencePartialUnreportedMinutesHT": [42], "absencePartialUnreportedMinutesVT": [42], "absencePartialReportedMinutesHT": [42], "absencePartialReportedMinutesVT": [42]}, "like": {"external": {"sourceID": "example", "source": "example"}, "motherTongue": "example", "modernLanguageInSchoolChoice": "example", "modernLanguageInLanguageChoice": "example", "archiveYear": "example"}, "notLike": {"external": {"sourceID": "example", "source": "example"}, "motherTongue": "example", "modernLanguageInSchoolChoice": "example", "modernLanguageInLanguageChoice": "example", "archiveYear": "example"}, "null": {"meta": {"createdBy": true, "updatedAt": true, "updatedBy": true}, "external": {"sourceID": true, "source": true}, "schoolYear": true, "childcareMaxHours": true, "motherTongue": true, "modernLanguageAlternative": true, "modernLanguageInSchoolChoice": true, "modernLanguageInLanguageChoice": true, "endDate": true, "archiveYear": true, "archivedAt": true, "attendanceMinutesHT": true, "attendanceMinutesVT": true, "absenceUnreportedMinutesHT": true, "absenceUnreportedMinutesVT": true, "absenceReportedMinutesHT": true, "absenceReportedMinutesVT": true, "absencePartialUnreportedMinutesHT": true, "absencePartialUnreportedMinutesVT": true, "absencePartialReportedMinutesHT": true, "absencePartialReportedMinutesVT": true}, "notNull": {"meta": {"createdBy": true, "updatedAt": true, "updatedBy": true}, "external": {"sourceID": true, "source": true}, "schoolYear": true, "childcareMaxHours": true, "motherTongue": true, "modernLanguageAlternative": true, "modernLanguageInSchoolChoice": true, "modernLanguageInLanguageChoice": true, "endDate": true, "archiveYear": true, "archivedAt": true, "attendanceMinutesHT": true, "attendanceMinutesVT": true, "absenceUnreportedMinutesHT": true, "absenceUnreportedMinutesVT": true, "absenceReportedMinutesHT": true, "absenceReportedMinutesVT": true, "absencePartialUnreportedMinutesHT": true, "absencePartialUnreportedMinutesVT": true, "absencePartialReportedMinutesHT": true, "absencePartialReportedMinutesVT": true}, "orCondition": true}}
       responses:
         "400":
           application/json: {"error": {"code": "BadRequest", "message": "The request contains invalid parameters or malformed data", "requestID": "550e8400-e29b-41d4-a716-446655440000"}}
@@ -11092,7 +11092,7 @@ examples:
           limit: 1
           offset: 0
       requestBody:
-        application/json: {"filter": {"equals": {"id": "123e4567-e89b-12d3-a456-426614174000", "meta": {"createdAt": "2024-01-15T10:30:00Z", "createdBy": "123e4567-e89b-12d3-a456-426614174000", "updatedAt": "2024-01-15T10:30:00Z", "updatedBy": "123e4567-e89b-12d3-a456-426614174000"}, "external": {"sourceID": "example", "source": "example"}, "studentID": "123e4567-e89b-12d3-a456-426614174000", "schoolID": "123e4567-e89b-12d3-a456-426614174000", "hasChildcare": true, "childcareMaxHours": 42, "motherTongue": "example", "swedishAsSecondLanguage": true, "motherTongueEntitled": true, "motherTongueParticipates": true, "modernLanguageInSchoolChoice": "example", "modernLanguageInLanguageChoice": "example", "startDate": "2024-01-15", "endDate": "2024-01-15", "archiveYear": "example", "archivedAt": "2024-01-15T10:30:00Z"}, "notEquals": {"id": "123e4567-e89b-12d3-a456-426614174000", "meta": {"createdAt": "2024-01-15T10:30:00Z", "createdBy": "123e4567-e89b-12d3-a456-426614174000", "updatedAt": "2024-01-15T10:30:00Z", "updatedBy": "123e4567-e89b-12d3-a456-426614174000"}, "external": {"sourceID": "example", "source": "example"}, "studentID": "123e4567-e89b-12d3-a456-426614174000", "schoolID": "123e4567-e89b-12d3-a456-426614174000", "hasChildcare": true, "childcareMaxHours": 42, "motherTongue": "example", "swedishAsSecondLanguage": true, "motherTongueEntitled": true, "motherTongueParticipates": true, "modernLanguageInSchoolChoice": "example", "modernLanguageInLanguageChoice": "example", "startDate": "2024-01-15", "endDate": "2024-01-15", "archiveYear": "example", "archivedAt": "2024-01-15T10:30:00Z"}, "greaterThan": {"meta": {"createdAt": "2024-01-15T10:30:00Z", "updatedAt": "2024-01-15T10:30:00Z"}, "childcareMaxHours": 42, "startDate": "2024-01-15", "endDate": "2024-01-15", "archivedAt": "2024-01-15T10:30:00Z"}, "smallerThan": {"meta": {"createdAt": "2024-01-15T10:30:00Z", "updatedAt": "2024-01-15T10:30:00Z"}, "childcareMaxHours": 42, "startDate": "2024-01-15", "endDate": "2024-01-15", "archivedAt": "2024-01-15T10:30:00Z"}, "greaterOrEqual": {"meta": {"createdAt": "2024-01-15T10:30:00Z", "updatedAt": "2024-01-15T10:30:00Z"}, "childcareMaxHours": 42, "startDate": "2024-01-15", "endDate": "2024-01-15", "archivedAt": "2024-01-15T10:30:00Z"}, "smallerOrEqual": {"meta": {"createdAt": "2024-01-15T10:30:00Z", "updatedAt": "2024-01-15T10:30:00Z"}, "childcareMaxHours": 42, "startDate": "2024-01-15", "endDate": "2024-01-15", "archivedAt": "2024-01-15T10:30:00Z"}, "contains": {"id": ["123e4567-e89b-12d3-a456-426614174000"], "meta": {"createdBy": ["123e4567-e89b-12d3-a456-426614174000"], "updatedBy": ["123e4567-e89b-12d3-a456-426614174000"]}, "external": {"sourceID": ["example"], "source": ["example"]}, "studentID": ["123e4567-e89b-12d3-a456-426614174000"], "schoolID": ["123e4567-e89b-12d3-a456-426614174000"], "hasChildcare": [true], "childcareMaxHours": [42], "motherTongue": ["example"], "swedishAsSecondLanguage": [true], "motherTongueEntitled": [true], "motherTongueParticipates": [true], "modernLanguageInSchoolChoice": ["example"], "modernLanguageInLanguageChoice": ["example"], "startDate": ["2024-01-15"], "endDate": ["2024-01-15"], "archiveYear": ["example"]}, "notContains": {"id": ["123e4567-e89b-12d3-a456-426614174000"], "meta": {"createdBy": ["123e4567-e89b-12d3-a456-426614174000"], "updatedBy": ["123e4567-e89b-12d3-a456-426614174000"]}, "external": {"sourceID": ["example"], "source": ["example"]}, "studentID": ["123e4567-e89b-12d3-a456-426614174000"], "schoolID": ["123e4567-e89b-12d3-a456-426614174000"], "hasChildcare": [true], "childcareMaxHours": [42], "motherTongue": ["example"], "swedishAsSecondLanguage": [true], "motherTongueEntitled": [true], "motherTongueParticipates": [true], "modernLanguageInSchoolChoice": ["example"], "modernLanguageInLanguageChoice": ["example"], "startDate": ["2024-01-15"], "endDate": ["2024-01-15"], "archiveYear": ["example"]}, "like": {"external": {"sourceID": "example", "source": "example"}, "motherTongue": "example", "modernLanguageInSchoolChoice": "example", "modernLanguageInLanguageChoice": "example", "archiveYear": "example"}, "notLike": {"external": {"sourceID": "example", "source": "example"}, "motherTongue": "example", "modernLanguageInSchoolChoice": "example", "modernLanguageInLanguageChoice": "example", "archiveYear": "example"}, "null": {"meta": {"createdBy": true, "updatedAt": true, "updatedBy": true}, "external": {"sourceID": true, "source": true}, "schoolYear": true, "childcareMaxHours": true, "motherTongue": true, "modernLanguageAlternative": true, "modernLanguageInSchoolChoice": true, "modernLanguageInLanguageChoice": true, "endDate": true, "archiveYear": true, "archivedAt": true}, "notNull": {"meta": {"createdBy": true, "updatedAt": true, "updatedBy": true}, "external": {"sourceID": true, "source": true}, "schoolYear": true, "childcareMaxHours": true, "motherTongue": true, "modernLanguageAlternative": true, "modernLanguageInSchoolChoice": true, "modernLanguageInLanguageChoice": true, "endDate": true, "archiveYear": true, "archivedAt": true}, "orCondition": true}}
+        application/json: {"filter": {"equals": {"id": "123e4567-e89b-12d3-a456-426614174000", "meta": {"createdAt": "2024-01-15T10:30:00Z", "createdBy": "123e4567-e89b-12d3-a456-426614174000", "updatedAt": "2024-01-15T10:30:00Z", "updatedBy": "123e4567-e89b-12d3-a456-426614174000"}, "external": {"sourceID": "example", "source": "example"}, "studentID": "123e4567-e89b-12d3-a456-426614174000", "schoolID": "123e4567-e89b-12d3-a456-426614174000", "hasChildcare": true, "childcareMaxHours": 42, "motherTongue": "example", "swedishAsSecondLanguage": true, "motherTongueEntitled": true, "motherTongueParticipates": true, "modernLanguageInSchoolChoice": "example", "modernLanguageInLanguageChoice": "example", "startDate": "2024-01-15", "endDate": "2024-01-15", "archiveYear": "example", "archivedAt": "2024-01-15T10:30:00Z", "attendanceMinutesHT": 42, "attendanceMinutesVT": 42, "absenceUnreportedMinutesHT": 42, "absenceUnreportedMinutesVT": 42, "absenceReportedMinutesHT": 42, "absenceReportedMinutesVT": 42, "absencePartialUnreportedMinutesHT": 42, "absencePartialUnreportedMinutesVT": 42, "absencePartialReportedMinutesHT": 42, "absencePartialReportedMinutesVT": 42}, "notEquals": {"id": "123e4567-e89b-12d3-a456-426614174000", "meta": {"createdAt": "2024-01-15T10:30:00Z", "createdBy": "123e4567-e89b-12d3-a456-426614174000", "updatedAt": "2024-01-15T10:30:00Z", "updatedBy": "123e4567-e89b-12d3-a456-426614174000"}, "external": {"sourceID": "example", "source": "example"}, "studentID": "123e4567-e89b-12d3-a456-426614174000", "schoolID": "123e4567-e89b-12d3-a456-426614174000", "hasChildcare": true, "childcareMaxHours": 42, "motherTongue": "example", "swedishAsSecondLanguage": true, "motherTongueEntitled": true, "motherTongueParticipates": true, "modernLanguageInSchoolChoice": "example", "modernLanguageInLanguageChoice": "example", "startDate": "2024-01-15", "endDate": "2024-01-15", "archiveYear": "example", "archivedAt": "2024-01-15T10:30:00Z", "attendanceMinutesHT": 42, "attendanceMinutesVT": 42, "absenceUnreportedMinutesHT": 42, "absenceUnreportedMinutesVT": 42, "absenceReportedMinutesHT": 42, "absenceReportedMinutesVT": 42, "absencePartialUnreportedMinutesHT": 42, "absencePartialUnreportedMinutesVT": 42, "absencePartialReportedMinutesHT": 42, "absencePartialReportedMinutesVT": 42}, "greaterThan": {"meta": {"createdAt": "2024-01-15T10:30:00Z", "updatedAt": "2024-01-15T10:30:00Z"}, "childcareMaxHours": 42, "startDate": "2024-01-15", "endDate": "2024-01-15", "archivedAt": "2024-01-15T10:30:00Z", "attendanceMinutesHT": 42, "attendanceMinutesVT": 42, "absenceUnreportedMinutesHT": 42, "absenceUnreportedMinutesVT": 42, "absenceReportedMinutesHT": 42, "absenceReportedMinutesVT": 42, "absencePartialUnreportedMinutesHT": 42, "absencePartialUnreportedMinutesVT": 42, "absencePartialReportedMinutesHT": 42, "absencePartialReportedMinutesVT": 42}, "smallerThan": {"meta": {"createdAt": "2024-01-15T10:30:00Z", "updatedAt": "2024-01-15T10:30:00Z"}, "childcareMaxHours": 42, "startDate": "2024-01-15", "endDate": "2024-01-15", "archivedAt": "2024-01-15T10:30:00Z", "attendanceMinutesHT": 42, "attendanceMinutesVT": 42, "absenceUnreportedMinutesHT": 42, "absenceUnreportedMinutesVT": 42, "absenceReportedMinutesHT": 42, "absenceReportedMinutesVT": 42, "absencePartialUnreportedMinutesHT": 42, "absencePartialUnreportedMinutesVT": 42, "absencePartialReportedMinutesHT": 42, "absencePartialReportedMinutesVT": 42}, "greaterOrEqual": {"meta": {"createdAt": "2024-01-15T10:30:00Z", "updatedAt": "2024-01-15T10:30:00Z"}, "childcareMaxHours": 42, "startDate": "2024-01-15", "endDate": "2024-01-15", "archivedAt": "2024-01-15T10:30:00Z", "attendanceMinutesHT": 42, "attendanceMinutesVT": 42, "absenceUnreportedMinutesHT": 42, "absenceUnreportedMinutesVT": 42, "absenceReportedMinutesHT": 42, "absenceReportedMinutesVT": 42, "absencePartialUnreportedMinutesHT": 42, "absencePartialUnreportedMinutesVT": 42, "absencePartialReportedMinutesHT": 42, "absencePartialReportedMinutesVT": 42}, "smallerOrEqual": {"meta": {"createdAt": "2024-01-15T10:30:00Z", "updatedAt": "2024-01-15T10:30:00Z"}, "childcareMaxHours": 42, "startDate": "2024-01-15", "endDate": "2024-01-15", "archivedAt": "2024-01-15T10:30:00Z", "attendanceMinutesHT": 42, "attendanceMinutesVT": 42, "absenceUnreportedMinutesHT": 42, "absenceUnreportedMinutesVT": 42, "absenceReportedMinutesHT": 42, "absenceReportedMinutesVT": 42, "absencePartialUnreportedMinutesHT": 42, "absencePartialUnreportedMinutesVT": 42, "absencePartialReportedMinutesHT": 42, "absencePartialReportedMinutesVT": 42}, "contains": {"id": ["123e4567-e89b-12d3-a456-426614174000"], "meta": {"createdBy": ["123e4567-e89b-12d3-a456-426614174000"], "updatedBy": ["123e4567-e89b-12d3-a456-426614174000"]}, "external": {"sourceID": ["example"], "source": ["example"]}, "studentID": ["123e4567-e89b-12d3-a456-426614174000"], "schoolID": ["123e4567-e89b-12d3-a456-426614174000"], "hasChildcare": [true], "childcareMaxHours": [42], "motherTongue": ["example"], "swedishAsSecondLanguage": [true], "motherTongueEntitled": [true], "motherTongueParticipates": [true], "modernLanguageInSchoolChoice": ["example"], "modernLanguageInLanguageChoice": ["example"], "startDate": ["2024-01-15"], "endDate": ["2024-01-15"], "archiveYear": ["example"], "attendanceMinutesHT": [42], "attendanceMinutesVT": [42], "absenceUnreportedMinutesHT": [42], "absenceUnreportedMinutesVT": [42], "absenceReportedMinutesHT": [42], "absenceReportedMinutesVT": [42], "absencePartialUnreportedMinutesHT": [42], "absencePartialUnreportedMinutesVT": [42], "absencePartialReportedMinutesHT": [42], "absencePartialReportedMinutesVT": [42]}, "notContains": {"id": ["123e4567-e89b-12d3-a456-426614174000"], "meta": {"createdBy": ["123e4567-e89b-12d3-a456-426614174000"], "updatedBy": ["123e4567-e89b-12d3-a456-426614174000"]}, "external": {"sourceID": ["example"], "source": ["example"]}, "studentID": ["123e4567-e89b-12d3-a456-426614174000"], "schoolID": ["123e4567-e89b-12d3-a456-426614174000"], "hasChildcare": [true], "childcareMaxHours": [42], "motherTongue": ["example"], "swedishAsSecondLanguage": [true], "motherTongueEntitled": [true], "motherTongueParticipates": [true], "modernLanguageInSchoolChoice": ["example"], "modernLanguageInLanguageChoice": ["example"], "startDate": ["2024-01-15"], "endDate": ["2024-01-15"], "archiveYear": ["example"], "attendanceMinutesHT": [42], "attendanceMinutesVT": [42], "absenceUnreportedMinutesHT": [42], "absenceUnreportedMinutesVT": [42], "absenceReportedMinutesHT": [42], "absenceReportedMinutesVT": [42], "absencePartialUnreportedMinutesHT": [42], "absencePartialUnreportedMinutesVT": [42], "absencePartialReportedMinutesHT": [42], "absencePartialReportedMinutesVT": [42]}, "like": {"external": {"sourceID": "example", "source": "example"}, "motherTongue": "example", "modernLanguageInSchoolChoice": "example", "modernLanguageInLanguageChoice": "example", "archiveYear": "example"}, "notLike": {"external": {"sourceID": "example", "source": "example"}, "motherTongue": "example", "modernLanguageInSchoolChoice": "example", "modernLanguageInLanguageChoice": "example", "archiveYear": "example"}, "null": {"meta": {"createdBy": true, "updatedAt": true, "updatedBy": true}, "external": {"sourceID": true, "source": true}, "schoolYear": true, "childcareMaxHours": true, "motherTongue": true, "modernLanguageAlternative": true, "modernLanguageInSchoolChoice": true, "modernLanguageInLanguageChoice": true, "endDate": true, "archiveYear": true, "archivedAt": true, "attendanceMinutesHT": true, "attendanceMinutesVT": true, "absenceUnreportedMinutesHT": true, "absenceUnreportedMinutesVT": true, "absenceReportedMinutesHT": true, "absenceReportedMinutesVT": true, "absencePartialUnreportedMinutesHT": true, "absencePartialUnreportedMinutesVT": true, "absencePartialReportedMinutesHT": true, "absencePartialReportedMinutesVT": true}, "notNull": {"meta": {"createdBy": true, "updatedAt": true, "updatedBy": true}, "external": {"sourceID": true, "source": true}, "schoolYear": true, "childcareMaxHours": true, "motherTongue": true, "modernLanguageAlternative": true, "modernLanguageInSchoolChoice": true, "modernLanguageInLanguageChoice": true, "endDate": true, "archiveYear": true, "archivedAt": true, "attendanceMinutesHT": true, "attendanceMinutesVT": true, "absenceUnreportedMinutesHT": true, "absenceUnreportedMinutesVT": true, "absenceReportedMinutesHT": true, "absenceReportedMinutesVT": true, "absencePartialUnreportedMinutesHT": true, "absencePartialUnreportedMinutesVT": true, "absencePartialReportedMinutesHT": true, "absencePartialReportedMinutesVT": true}, "orCondition": true}}
       responses:
         "422":
           application/json: {"error": {"code": "UnprocessableEntity", "message": "Validation failed for StudentPlacement Search endpoint", "requestID": "550e8400-e29b-41d4-a716-446655440000"}}
@@ -11103,7 +11103,7 @@ examples:
           id: "123e4567-e89b-12d3-a456-426614174000"
       responses:
         "200":
-          application/json: {"id": "123e4567-e89b-12d3-a456-426614174000", "meta": {"createdAt": "2024-01-15T10:30:00Z", "createdBy": "987fcdeb-51a2-43d1-b567-123456789abc", "updatedAt": "2024-01-15T14:45:00Z", "updatedBy": "987fcdeb-51a2-43d1-b567-123456789abc"}, "external": {"sourceID": "12345678", "source": "ExternalIntegrationAPI"}, "studentID": "123e4567-e89b-12d3-a456-426614174000", "schoolID": "123e4567-e89b-12d3-a456-426614174000", "schoolType": "GR", "schoolYear": "1", "hasChildcare": true, "childcareMaxHours": 15, "motherTongue": "ARA", "modernLanguageAlternative": "EN", "swedishAsSecondLanguage": false, "motherTongueEntitled": false, "motherTongueParticipates": false, "modernLanguageInSchoolChoice": "DEU", "modernLanguageInLanguageChoice": "FRA", "startDate": "2024-08-01", "endDate": "2025-08-01", "archiveYear": "2024_2025", "archivedAt": "2024-08-01T00:00:00Z"}
+          application/json: {"id": "123e4567-e89b-12d3-a456-426614174000", "meta": {"createdAt": "2024-01-15T10:30:00Z", "createdBy": "987fcdeb-51a2-43d1-b567-123456789abc", "updatedAt": "2024-01-15T14:45:00Z", "updatedBy": "987fcdeb-51a2-43d1-b567-123456789abc"}, "external": {"sourceID": "12345678", "source": "ExternalIntegrationAPI"}, "studentID": "123e4567-e89b-12d3-a456-426614174000", "schoolID": "123e4567-e89b-12d3-a456-426614174000", "schoolType": "GR", "schoolYear": "1", "hasChildcare": true, "childcareMaxHours": 15, "motherTongue": "ARA", "modernLanguageAlternative": "EN", "swedishAsSecondLanguage": false, "motherTongueEntitled": false, "motherTongueParticipates": false, "modernLanguageInSchoolChoice": "DEU", "modernLanguageInLanguageChoice": "FRA", "startDate": "2024-08-01", "endDate": "2025-08-01", "archiveYear": "2024_2025", "archivedAt": "2024-08-01T00:00:00Z", "attendanceMinutesHT": 240, "attendanceMinutesVT": 240, "absenceUnreportedMinutesHT": 45, "absenceUnreportedMinutesVT": 45, "absenceReportedMinutesHT": 30, "absenceReportedMinutesVT": 30, "absencePartialUnreportedMinutesHT": 15, "absencePartialUnreportedMinutesVT": 15, "absencePartialReportedMinutesHT": 10, "absencePartialReportedMinutesVT": 10}
     errorExample:
       parameters:
         path:
@@ -11171,7 +11171,7 @@ examples:
         application/json: {"external": {"sourceID": "12345678"}, "schoolType": "GR", "schoolYear": "1", "hasChildcare": true, "childcareMaxHours": 15, "motherTongue": "ARA", "modernLanguageAlternative": "EN", "swedishAsSecondLanguage": false, "motherTongueEntitled": false, "motherTongueParticipates": false, "modernLanguageInSchoolChoice": "DEU", "modernLanguageInLanguageChoice": "FRA", "startDate": "2024-08-01", "endDate": "2025-08-01"}
       responses:
         "200":
-          application/json: {"id": "123e4567-e89b-12d3-a456-426614174000", "meta": {"createdAt": "2024-01-15T10:30:00Z", "createdBy": "987fcdeb-51a2-43d1-b567-123456789abc", "updatedAt": "2024-01-15T14:45:00Z", "updatedBy": "987fcdeb-51a2-43d1-b567-123456789abc"}, "external": {"sourceID": "12345678", "source": "ExternalIntegrationAPI"}, "studentID": "123e4567-e89b-12d3-a456-426614174000", "schoolID": "123e4567-e89b-12d3-a456-426614174000", "schoolType": "GR", "schoolYear": "1", "hasChildcare": true, "childcareMaxHours": 15, "motherTongue": "SWE", "modernLanguageAlternative": "EN", "swedishAsSecondLanguage": false, "motherTongueEntitled": false, "motherTongueParticipates": false, "modernLanguageInSchoolChoice": "deu", "modernLanguageInLanguageChoice": "fra", "startDate": "2024-08-01", "endDate": "2025-08-01", "archiveYear": "2024_2025", "archivedAt": "2024-08-01T00:00:00Z"}
+          application/json: {"id": "123e4567-e89b-12d3-a456-426614174000", "meta": {"createdAt": "2024-01-15T10:30:00Z", "createdBy": "987fcdeb-51a2-43d1-b567-123456789abc", "updatedAt": "2024-01-15T14:45:00Z", "updatedBy": "987fcdeb-51a2-43d1-b567-123456789abc"}, "external": {"sourceID": "12345678", "source": "ExternalIntegrationAPI"}, "studentID": "123e4567-e89b-12d3-a456-426614174000", "schoolID": "123e4567-e89b-12d3-a456-426614174000", "schoolType": "GR", "schoolYear": "1", "hasChildcare": true, "childcareMaxHours": 15, "motherTongue": "SWE", "modernLanguageAlternative": "EN", "swedishAsSecondLanguage": false, "motherTongueEntitled": false, "motherTongueParticipates": false, "modernLanguageInSchoolChoice": "deu", "modernLanguageInLanguageChoice": "fra", "startDate": "2024-08-01", "endDate": "2025-08-01", "archiveYear": "2024_2025", "archivedAt": "2024-08-01T00:00:00Z", "attendanceMinutesHT": 240, "attendanceMinutesVT": 240, "absenceUnreportedMinutesHT": 45, "absenceUnreportedMinutesVT": 45, "absenceReportedMinutesHT": 30, "absenceReportedMinutesVT": 30, "absencePartialUnreportedMinutesHT": 15, "absencePartialUnreportedMinutesVT": 15, "absencePartialReportedMinutesHT": 10, "absencePartialReportedMinutesVT": 10}
         "400":
           application/json: {"error": {"code": "BadRequest", "message": "The request contains invalid parameters or malformed data", "requestID": "550e8400-e29b-41d4-a716-446655440000"}}
         "401":
@@ -11196,7 +11196,7 @@ examples:
         application/json: {"external": {"sourceID": "12345678"}, "schoolType": "GR", "schoolYear": "1", "hasChildcare": true, "childcareMaxHours": 15, "motherTongue": "SWE", "modernLanguageAlternative": "EN", "swedishAsSecondLanguage": false, "motherTongueEntitled": false, "motherTongueParticipates": false, "modernLanguageInSchoolChoice": "deu", "modernLanguageInLanguageChoice": "fra", "startDate": "2024-08-01", "endDate": "2025-08-01"}
       responses:
         "200":
-          application/json: {"id": "123e4567-e89b-12d3-a456-426614174000", "meta": {"createdAt": "2024-01-15T10:30:00Z", "createdBy": "987fcdeb-51a2-43d1-b567-123456789abc", "updatedAt": "2024-01-15T14:45:00Z", "updatedBy": "987fcdeb-51a2-43d1-b567-123456789abc"}, "external": {"sourceID": "12345678", "source": "ExternalIntegrationAPI"}, "studentID": "123e4567-e89b-12d3-a456-426614174000", "schoolID": "123e4567-e89b-12d3-a456-426614174000", "schoolType": "GR", "schoolYear": "1", "hasChildcare": true, "childcareMaxHours": 15, "motherTongue": "ARA", "modernLanguageAlternative": "EN", "swedishAsSecondLanguage": false, "motherTongueEntitled": false, "motherTongueParticipates": false, "modernLanguageInSchoolChoice": "DEU", "modernLanguageInLanguageChoice": "FRA", "startDate": "2024-08-01", "endDate": "2025-08-01", "archiveYear": "2024_2025", "archivedAt": "2024-08-01T00:00:00Z"}
+          application/json: {"id": "123e4567-e89b-12d3-a456-426614174000", "meta": {"createdAt": "2024-01-15T10:30:00Z", "createdBy": "987fcdeb-51a2-43d1-b567-123456789abc", "updatedAt": "2024-01-15T14:45:00Z", "updatedBy": "987fcdeb-51a2-43d1-b567-123456789abc"}, "external": {"sourceID": "12345678", "source": "ExternalIntegrationAPI"}, "studentID": "123e4567-e89b-12d3-a456-426614174000", "schoolID": "123e4567-e89b-12d3-a456-426614174000", "schoolType": "GR", "schoolYear": "1", "hasChildcare": true, "childcareMaxHours": 15, "motherTongue": "ARA", "modernLanguageAlternative": "EN", "swedishAsSecondLanguage": false, "motherTongueEntitled": false, "motherTongueParticipates": false, "modernLanguageInSchoolChoice": "DEU", "modernLanguageInLanguageChoice": "FRA", "startDate": "2024-08-01", "endDate": "2025-08-01", "archiveYear": "2024_2025", "archivedAt": "2024-08-01T00:00:00Z", "attendanceMinutesHT": 240, "attendanceMinutesVT": 240, "absenceUnreportedMinutesHT": 45, "absenceUnreportedMinutesVT": 45, "absenceReportedMinutesHT": 30, "absenceReportedMinutesVT": 30, "absencePartialUnreportedMinutesHT": 15, "absencePartialUnreportedMinutesVT": 15, "absencePartialReportedMinutesHT": 10, "absencePartialReportedMinutesVT": 10}
     errorExample:
       parameters:
         path:
@@ -11234,7 +11234,7 @@ examples:
           id: "123e4567-e89b-12d3-a456-426614174000"
       responses:
         "200":
-          application/json: {"id": "123e4567-e89b-12d3-a456-426614174000", "meta": {"createdAt": "2024-01-15T10:30:00Z", "createdBy": "987fcdeb-51a2-43d1-b567-123456789abc", "updatedAt": "2024-01-15T14:45:00Z", "updatedBy": "987fcdeb-51a2-43d1-b567-123456789abc"}, "external": {"sourceID": "12345678", "source": "ExternalIntegrationAPI"}, "studentID": "123e4567-e89b-12d3-a456-426614174000", "schoolID": "123e4567-e89b-12d3-a456-426614174000", "schoolType": "GR", "schoolYear": "1", "hasChildcare": true, "childcareMaxHours": 15, "motherTongue": "ARA", "modernLanguageAlternative": "EN", "swedishAsSecondLanguage": false, "motherTongueEntitled": false, "motherTongueParticipates": false, "modernLanguageInSchoolChoice": "DEU", "modernLanguageInLanguageChoice": "FRA", "startDate": "2024-08-01", "endDate": "2025-08-01", "archiveYear": "2024_2025", "archivedAt": "2024-08-01T00:00:00Z"}
+          application/json: {"id": "123e4567-e89b-12d3-a456-426614174000", "meta": {"createdAt": "2024-01-15T10:30:00Z", "createdBy": "987fcdeb-51a2-43d1-b567-123456789abc", "updatedAt": "2024-01-15T14:45:00Z", "updatedBy": "987fcdeb-51a2-43d1-b567-123456789abc"}, "external": {"sourceID": "12345678", "source": "ExternalIntegrationAPI"}, "studentID": "123e4567-e89b-12d3-a456-426614174000", "schoolID": "123e4567-e89b-12d3-a456-426614174000", "schoolType": "GR", "schoolYear": "1", "hasChildcare": true, "childcareMaxHours": 15, "motherTongue": "ARA", "modernLanguageAlternative": "EN", "swedishAsSecondLanguage": false, "motherTongueEntitled": false, "motherTongueParticipates": false, "modernLanguageInSchoolChoice": "DEU", "modernLanguageInLanguageChoice": "FRA", "startDate": "2024-08-01", "endDate": "2025-08-01", "archiveYear": "2024_2025", "archivedAt": "2024-08-01T00:00:00Z", "attendanceMinutesHT": 240, "attendanceMinutesVT": 240, "absenceUnreportedMinutesHT": 45, "absenceUnreportedMinutesVT": 45, "absenceReportedMinutesHT": 30, "absenceReportedMinutesVT": 30, "absencePartialUnreportedMinutesHT": 15, "absencePartialUnreportedMinutesVT": 15, "absencePartialReportedMinutesHT": 10, "absencePartialReportedMinutesVT": 10}
     errorExample:
       parameters:
         path:
@@ -11261,7 +11261,7 @@ examples:
           id: "123e4567-e89b-12d3-a456-426614174000"
       responses:
         "200":
-          application/json: {"id": "123e4567-e89b-12d3-a456-426614174000", "meta": {"createdAt": "2024-01-15T10:30:00Z", "createdBy": "987fcdeb-51a2-43d1-b567-123456789abc", "updatedAt": "2024-01-15T14:45:00Z", "updatedBy": "987fcdeb-51a2-43d1-b567-123456789abc"}, "external": {"sourceID": "12345678", "source": "ExternalIntegrationAPI"}, "studentID": "123e4567-e89b-12d3-a456-426614174000", "schoolID": "123e4567-e89b-12d3-a456-426614174000", "schoolType": "GR", "schoolYear": "1", "hasChildcare": true, "childcareMaxHours": 15, "motherTongue": "ARA", "modernLanguageAlternative": "EN", "swedishAsSecondLanguage": false, "motherTongueEntitled": false, "motherTongueParticipates": false, "modernLanguageInSchoolChoice": "DEU", "modernLanguageInLanguageChoice": "FRA", "startDate": "2024-08-01", "endDate": "2025-08-01", "archiveYear": "2024_2025", "archivedAt": "2024-08-01T00:00:00Z"}
+          application/json: {"id": "123e4567-e89b-12d3-a456-426614174000", "meta": {"createdAt": "2024-01-15T10:30:00Z", "createdBy": "987fcdeb-51a2-43d1-b567-123456789abc", "updatedAt": "2024-01-15T14:45:00Z", "updatedBy": "987fcdeb-51a2-43d1-b567-123456789abc"}, "external": {"sourceID": "12345678", "source": "ExternalIntegrationAPI"}, "studentID": "123e4567-e89b-12d3-a456-426614174000", "schoolID": "123e4567-e89b-12d3-a456-426614174000", "schoolType": "GR", "schoolYear": "1", "hasChildcare": true, "childcareMaxHours": 15, "motherTongue": "ARA", "modernLanguageAlternative": "EN", "swedishAsSecondLanguage": false, "motherTongueEntitled": false, "motherTongueParticipates": false, "modernLanguageInSchoolChoice": "DEU", "modernLanguageInLanguageChoice": "FRA", "startDate": "2024-08-01", "endDate": "2025-08-01", "archiveYear": "2024_2025", "archivedAt": "2024-08-01T00:00:00Z", "attendanceMinutesHT": 240, "attendanceMinutesVT": 240, "absenceUnreportedMinutesHT": 45, "absenceUnreportedMinutesVT": 45, "absenceReportedMinutesHT": 30, "absenceReportedMinutesVT": 30, "absencePartialUnreportedMinutesHT": 15, "absencePartialUnreportedMinutesVT": 15, "absencePartialReportedMinutesHT": 10, "absencePartialReportedMinutesVT": 10}
     errorExample:
       parameters:
         path:
@@ -12076,6 +12076,7 @@ examples:
         "422":
           application/json: {"error": {"code": "UnprocessableEntity", "message": "Validation failed for Unit Update endpoint", "requestID": "550e8400-e29b-41d4-a716-446655440000"}}
 examplesVersion: 1.0.2
+releaseNotes: "## Csharp SDK Changes:\n* `Meitner.StudentPlacements.List()`:  `response.data[]` **Changed**\n* `Meitner.StudentPlacements.Create()`:  `response` **Changed**\n* `Meitner.StudentPlacements.Search()`: \n  *  `request.studentPlacementSearch.Filter` **Changed**\n  *  `response.data[]` **Changed**\n* `Meitner.StudentPlacements.Get()`:  `response` **Changed**\n* `Meitner.StudentPlacements.Update()`:  `response` **Changed**\n* `Meitner.StudentPlacements.Archive()`:  `response` **Changed**\n* `Meitner.StudentPlacements.Restore()`:  `response` **Changed**\n"
 generatedFiles:
   - .gitattributes
   - Meitner.sln
