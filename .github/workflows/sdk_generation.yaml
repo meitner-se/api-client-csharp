@@ -40,7 +40,9 @@ jobs:
   publish-nuget:
     needs: generate
     if: ${{ always() && !cancelled() && (github.event_name == 'workflow_dispatch' || github.event_name == 'schedule') }}
-    runs-on: ubuntu-latest
+    # Pin the image: ubuntu-latest moved to 26.04, which does not ship a .NET 8
+    # SDK and forced setup-dotnet to download whatever global.json asked for.
+    runs-on: ubuntu-24.04
     permissions:
       contents: read
       id-token: write
@@ -78,7 +80,12 @@ jobs:
         if: steps.nuget.outputs.exists != 'true'
         uses: actions/setup-dotnet@67a3573c9a986a3f9c594539f4ab511d57bb3ce9 # v4.3.1
         with:
-          global-json-file: global.json
+          # Speakeasy's global.json pins sdk.version 8.0.0 with rollForward
+          # latestMinor. actions/setup-dotnet treats that as an exact download
+          # of 8.0.0, which Microsoft no longer hosts (404 on
+          # builds.dotnet.microsoft.com — INF-12905). Install the latest 8.0
+          # patch instead; rollForward then accepts it at pack time.
+          dotnet-version: "8.0.x"
       - name: Pack
         if: steps.nuget.outputs.exists != 'true'
         run: dotnet pack src/Meitner/Meitner.csproj -c Release -o .
